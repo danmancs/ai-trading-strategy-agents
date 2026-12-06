@@ -13,7 +13,7 @@ Priority order is a decision, not a promise that every item will be performed.
 | E0006 | P1 | AI incremental-value ablation | AI vs conventional arms compared on untouched windows under equal budget |
 | E0007 | P1 | Second-venue replication | Frozen rule reproduced on Kraken/Coinbase or rejected |
 | E0008 | P1 | Spot-perpetual basis/funding family | Point-in-time derivative data and liquidation-aware simulation |
-| E0009 | P2 | Prediction-market relative-value feasibility | Legal/access/data review and one no-money historical study |
+| E0009 | P2 | Prediction-market relative-value feasibility | [Historical feasibility complete](experiments/E0009-weather-basket-parity.md). Reject the sampled YES weather-basket screen. NO coverage was insufficient. |
 | E0011 | P2 | Market-making adverse-selection filter | [Development complete](experiments/E0011-flow-markouts.md). The Coinbase midpoint screen rejected the fixed imbalance rule. |
 | E0012 | P1 | Cross-asset ETF trend and rotation | [Development complete](experiments/E0012-cross-asset-etf.md). Neither rule advanced. Original commodity/T-bill variant awaits suitable OHLC. |
 | E0013 | P1 | Volatility futures calendar carry | [Development complete](experiments/E0013-vix-calendar-carry.md). The fixed contango filter failed in both windows. |

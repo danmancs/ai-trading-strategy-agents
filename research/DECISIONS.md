@@ -60,3 +60,9 @@ The filtered rule never beat both primary controls in the same asset-year at the
 **Date:** 2026-12-06
 
 The selected benchmark from E0015 did not beat the matched long in either newly reserved period and exceeded the drawdown limit in both at the stress cost. The result does not justify independent-venue testing or using the remaining holdout. [Experiment report](experiments/E0016-ema-eth-validation.md).
+
+## Reject the sampled E0009 YES weather-basket screen
+
+**Date:** 2026-12-06
+
+The best modeled YES margin was negative after fees across 1,186 valid snapshots. No NO basket met the quote eligibility rule. These results are a historical price-screen decision. They do not establish executable prices or capacity. [Experiment report](experiments/E0009-weather-basket-parity.md).

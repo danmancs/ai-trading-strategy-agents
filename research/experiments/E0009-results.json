@@ -1,0 +1,1007 @@
+{
+  "advanced": false,
+  "events": {
+    "2026-06-01": {
+      "basket_metrics": {
+        "close_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "close_yes": {
+          "best_net_usd": "-0.1100",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_yes": {
+          "best_net_usd": "-0.1800",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        }
+      },
+      "eligible_no_minutes": 0,
+      "eligible_two_sided_minutes": 0,
+      "eligible_yes_minutes": 120,
+      "invalid_quote_minutes": 0,
+      "legs": [
+        "KXHIGHNY-26JUN01-B70.5",
+        "KXHIGHNY-26JUN01-B72.5",
+        "KXHIGHNY-26JUN01-B74.5",
+        "KXHIGHNY-26JUN01-B76.5",
+        "KXHIGHNY-26JUN01-T70",
+        "KXHIGHNY-26JUN01-T77"
+      ],
+      "missing_quote_minutes": 360,
+      "settlement_source": "National Weather Service"
+    },
+    "2026-06-02": {
+      "basket_metrics": {
+        "close_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "close_yes": {
+          "best_net_usd": "-0.0600",
+          "gross_positive_minutes": 1,
+          "net_positive_minutes": 0
+        },
+        "stressed_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_yes": {
+          "best_net_usd": "-0.2000",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        }
+      },
+      "eligible_no_minutes": 0,
+      "eligible_two_sided_minutes": 0,
+      "eligible_yes_minutes": 141,
+      "invalid_quote_minutes": 0,
+      "legs": [
+        "KXHIGHNY-26JUN02-B73.5",
+        "KXHIGHNY-26JUN02-B75.5",
+        "KXHIGHNY-26JUN02-B77.5",
+        "KXHIGHNY-26JUN02-B79.5",
+        "KXHIGHNY-26JUN02-T73",
+        "KXHIGHNY-26JUN02-T80"
+      ],
+      "missing_quote_minutes": 339,
+      "settlement_source": "National Weather Service"
+    },
+    "2026-06-03": {
+      "basket_metrics": {
+        "close_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "close_yes": {
+          "best_net_usd": "-0.1200",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_yes": {
+          "best_net_usd": "-0.1800",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        }
+      },
+      "eligible_no_minutes": 0,
+      "eligible_two_sided_minutes": 0,
+      "eligible_yes_minutes": 156,
+      "invalid_quote_minutes": 0,
+      "legs": [
+        "KXHIGHNY-26JUN03-B76.5",
+        "KXHIGHNY-26JUN03-B78.5",
+        "KXHIGHNY-26JUN03-B80.5",
+        "KXHIGHNY-26JUN03-B82.5",
+        "KXHIGHNY-26JUN03-T76",
+        "KXHIGHNY-26JUN03-T83"
+      ],
+      "missing_quote_minutes": 324,
+      "settlement_source": "National Weather Service"
+    },
+    "2026-06-04": {
+      "basket_metrics": {
+        "close_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "close_yes": {
+          "best_net_usd": "-0.1000",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_yes": {
+          "best_net_usd": "-0.1600",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        }
+      },
+      "eligible_no_minutes": 0,
+      "eligible_two_sided_minutes": 0,
+      "eligible_yes_minutes": 87,
+      "invalid_quote_minutes": 0,
+      "legs": [
+        "KXHIGHNY-26JUN04-B82.5",
+        "KXHIGHNY-26JUN04-B84.5",
+        "KXHIGHNY-26JUN04-B86.5",
+        "KXHIGHNY-26JUN04-B88.5",
+        "KXHIGHNY-26JUN04-T82",
+        "KXHIGHNY-26JUN04-T89"
+      ],
+      "missing_quote_minutes": 393,
+      "settlement_source": "National Weather Service"
+    },
+    "2026-06-05": {
+      "basket_metrics": {
+        "close_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "close_yes": {
+          "best_net_usd": "-0.1200",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_yes": {
+          "best_net_usd": "-0.1900",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        }
+      },
+      "eligible_no_minutes": 0,
+      "eligible_two_sided_minutes": 0,
+      "eligible_yes_minutes": 189,
+      "invalid_quote_minutes": 0,
+      "legs": [
+        "KXHIGHNY-26JUN05-B85.5",
+        "KXHIGHNY-26JUN05-B87.5",
+        "KXHIGHNY-26JUN05-B89.5",
+        "KXHIGHNY-26JUN05-B91.5",
+        "KXHIGHNY-26JUN05-T85",
+        "KXHIGHNY-26JUN05-T92"
+      ],
+      "missing_quote_minutes": 291,
+      "settlement_source": "National Weather Service"
+    },
+    "2026-06-06": {
+      "basket_metrics": {
+        "close_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "close_yes": {
+          "best_net_usd": "-0.1100",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_yes": {
+          "best_net_usd": "-0.2100",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        }
+      },
+      "eligible_no_minutes": 0,
+      "eligible_two_sided_minutes": 0,
+      "eligible_yes_minutes": 123,
+      "invalid_quote_minutes": 0,
+      "legs": [
+        "KXHIGHNY-26JUN06-B87.5",
+        "KXHIGHNY-26JUN06-B89.5",
+        "KXHIGHNY-26JUN06-B91.5",
+        "KXHIGHNY-26JUN06-B93.5",
+        "KXHIGHNY-26JUN06-T87",
+        "KXHIGHNY-26JUN06-T94"
+      ],
+      "missing_quote_minutes": 357,
+      "settlement_source": "National Weather Service"
+    },
+    "2026-06-07": {
+      "basket_metrics": {
+        "close_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "close_yes": {
+          "best_net_usd": "-0.0900",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_yes": {
+          "best_net_usd": "-0.1500",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        }
+      },
+      "eligible_no_minutes": 0,
+      "eligible_two_sided_minutes": 0,
+      "eligible_yes_minutes": 6,
+      "invalid_quote_minutes": 0,
+      "legs": [
+        "KXHIGHNY-26JUN07-B87.5",
+        "KXHIGHNY-26JUN07-B89.5",
+        "KXHIGHNY-26JUN07-B91.5",
+        "KXHIGHNY-26JUN07-B93.5",
+        "KXHIGHNY-26JUN07-T87",
+        "KXHIGHNY-26JUN07-T94"
+      ],
+      "missing_quote_minutes": 474,
+      "settlement_source": "National Weather Service"
+    },
+    "2026-09-01": {
+      "basket_metrics": {
+        "close_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "close_yes": {
+          "best_net_usd": "-0.0900",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_yes": {
+          "best_net_usd": "-0.1700",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        }
+      },
+      "eligible_no_minutes": 0,
+      "eligible_two_sided_minutes": 0,
+      "eligible_yes_minutes": 49,
+      "invalid_quote_minutes": 0,
+      "legs": [
+        "KXHIGHNY-26SEP01-B83.5",
+        "KXHIGHNY-26SEP01-B85.5",
+        "KXHIGHNY-26SEP01-B87.5",
+        "KXHIGHNY-26SEP01-B89.5",
+        "KXHIGHNY-26SEP01-T83",
+        "KXHIGHNY-26SEP01-T90"
+      ],
+      "missing_quote_minutes": 431,
+      "settlement_source": "The Weather Company"
+    },
+    "2026-09-02": {
+      "basket_metrics": {
+        "close_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "close_yes": {
+          "best_net_usd": "-0.1000",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_yes": {
+          "best_net_usd": "-0.1600",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        }
+      },
+      "eligible_no_minutes": 0,
+      "eligible_two_sided_minutes": 0,
+      "eligible_yes_minutes": 29,
+      "invalid_quote_minutes": 0,
+      "legs": [
+        "KXHIGHNY-26SEP02-B75.5",
+        "KXHIGHNY-26SEP02-B77.5",
+        "KXHIGHNY-26SEP02-B79.5",
+        "KXHIGHNY-26SEP02-B81.5",
+        "KXHIGHNY-26SEP02-T75",
+        "KXHIGHNY-26SEP02-T82"
+      ],
+      "missing_quote_minutes": 451,
+      "settlement_source": "The Weather Company"
+    },
+    "2026-09-03": {
+      "basket_metrics": {
+        "close_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "close_yes": {
+          "best_net_usd": "-0.0900",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_yes": {
+          "best_net_usd": "-0.1900",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        }
+      },
+      "eligible_no_minutes": 0,
+      "eligible_two_sided_minutes": 0,
+      "eligible_yes_minutes": 50,
+      "invalid_quote_minutes": 0,
+      "legs": [
+        "KXHIGHNY-26SEP03-B83.5",
+        "KXHIGHNY-26SEP03-B85.5",
+        "KXHIGHNY-26SEP03-B87.5",
+        "KXHIGHNY-26SEP03-B89.5",
+        "KXHIGHNY-26SEP03-T83",
+        "KXHIGHNY-26SEP03-T90"
+      ],
+      "missing_quote_minutes": 430,
+      "settlement_source": "The Weather Company"
+    },
+    "2026-09-04": {
+      "basket_metrics": {
+        "close_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "close_yes": {
+          "best_net_usd": "-0.0700",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_yes": {
+          "best_net_usd": "-0.1600",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        }
+      },
+      "eligible_no_minutes": 0,
+      "eligible_two_sided_minutes": 0,
+      "eligible_yes_minutes": 44,
+      "invalid_quote_minutes": 0,
+      "legs": [
+        "KXHIGHNY-26SEP04-B82.5",
+        "KXHIGHNY-26SEP04-B84.5",
+        "KXHIGHNY-26SEP04-B86.5",
+        "KXHIGHNY-26SEP04-B88.5",
+        "KXHIGHNY-26SEP04-T82",
+        "KXHIGHNY-26SEP04-T89"
+      ],
+      "missing_quote_minutes": 436,
+      "settlement_source": "The Weather Company"
+    },
+    "2026-09-05": {
+      "basket_metrics": {
+        "close_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "close_yes": {
+          "best_net_usd": "-0.0900",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_yes": {
+          "best_net_usd": "-0.2000",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        }
+      },
+      "eligible_no_minutes": 0,
+      "eligible_two_sided_minutes": 0,
+      "eligible_yes_minutes": 55,
+      "invalid_quote_minutes": 0,
+      "legs": [
+        "KXHIGHNY-26SEP05-B79.5",
+        "KXHIGHNY-26SEP05-B81.5",
+        "KXHIGHNY-26SEP05-B83.5",
+        "KXHIGHNY-26SEP05-B85.5",
+        "KXHIGHNY-26SEP05-T79",
+        "KXHIGHNY-26SEP05-T86"
+      ],
+      "missing_quote_minutes": 425,
+      "settlement_source": "The Weather Company"
+    },
+    "2026-09-06": {
+      "basket_metrics": {
+        "close_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "close_yes": {
+          "best_net_usd": "-0.0800",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_yes": {
+          "best_net_usd": "-0.1500",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        }
+      },
+      "eligible_no_minutes": 0,
+      "eligible_two_sided_minutes": 0,
+      "eligible_yes_minutes": 72,
+      "invalid_quote_minutes": 0,
+      "legs": [
+        "KXHIGHNY-26SEP06-B73.5",
+        "KXHIGHNY-26SEP06-B75.5",
+        "KXHIGHNY-26SEP06-B77.5",
+        "KXHIGHNY-26SEP06-B79.5",
+        "KXHIGHNY-26SEP06-T73",
+        "KXHIGHNY-26SEP06-T80"
+      ],
+      "missing_quote_minutes": 408,
+      "settlement_source": "The Weather Company"
+    },
+    "2026-09-07": {
+      "basket_metrics": {
+        "close_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "close_yes": {
+          "best_net_usd": "-0.0600",
+          "gross_positive_minutes": 1,
+          "net_positive_minutes": 0
+        },
+        "stressed_no": {
+          "best_net_usd": null,
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        },
+        "stressed_yes": {
+          "best_net_usd": "-0.1300",
+          "gross_positive_minutes": 0,
+          "net_positive_minutes": 0
+        }
+      },
+      "eligible_no_minutes": 0,
+      "eligible_two_sided_minutes": 0,
+      "eligible_yes_minutes": 65,
+      "invalid_quote_minutes": 0,
+      "legs": [
+        "KXHIGHNY-26SEP07-B77.5",
+        "KXHIGHNY-26SEP07-B79.5",
+        "KXHIGHNY-26SEP07-B81.5",
+        "KXHIGHNY-26SEP07-B83.5",
+        "KXHIGHNY-26SEP07-T77",
+        "KXHIGHNY-26SEP07-T84"
+      ],
+      "missing_quote_minutes": 415,
+      "settlement_source": "The Weather Company"
+    }
+  },
+  "source_responses": {
+    "KXHIGHNY": {
+      "sha256": "f56f05b417f24ee6053a30b882b0762b403e5a339b72d5b97513009ec3153452",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/series/KXHIGHNY"
+    },
+    "KXHIGHNY-26JUN01-B70.5-candles": {
+      "sha256": "f4c47add7b4fb1217efbd594fe383462fba7ce268868e4f7e0e4b60734d0c4c0",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN01-B70.5/candlesticks?start_ts=1780315200&end_ts=1780344000&period_interval=1"
+    },
+    "KXHIGHNY-26JUN01-B72.5-candles": {
+      "sha256": "6e6d28bf7d3f9d3481f2790fdda5f18a6929989b68d3cdcfa2ab8f4a19345fda",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN01-B72.5/candlesticks?start_ts=1780315200&end_ts=1780344000&period_interval=1"
+    },
+    "KXHIGHNY-26JUN01-B74.5-candles": {
+      "sha256": "5b752dee56e5b4b1e38a5f9f89b80fb8ae0cb64c64e8dd64d55add2f9d46af7d",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN01-B74.5/candlesticks?start_ts=1780315200&end_ts=1780344000&period_interval=1"
+    },
+    "KXHIGHNY-26JUN01-B76.5-candles": {
+      "sha256": "15a2cbbbb841f39612f077b6adda44f446eee7d5380c64c8a0153dd0a079d42b",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN01-B76.5/candlesticks?start_ts=1780315200&end_ts=1780344000&period_interval=1"
+    },
+    "KXHIGHNY-26JUN01-T70-candles": {
+      "sha256": "38b3ec40a7aa60e00c794966613a6090242c9350764cfbc771673a8b5090006d",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN01-T70/candlesticks?start_ts=1780315200&end_ts=1780344000&period_interval=1"
+    },
+    "KXHIGHNY-26JUN01-T77-candles": {
+      "sha256": "6af20482203406937b71ce10b2f5c14fbeadae2951a5f70e2b4dff75edf61eef",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN01-T77/candlesticks?start_ts=1780315200&end_ts=1780344000&period_interval=1"
+    },
+    "KXHIGHNY-26JUN01-event": {
+      "sha256": "319431d1daa42eb823ced51de9d32c055718a21310b5fc1bae14042d664344a5",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXHIGHNY-26JUN01"
+    },
+    "KXHIGHNY-26JUN01-markets": {
+      "sha256": "cb72db39b4b0614e3456b26a76c9c2b945177aa7d94ce40ba960ea1a286a2a5f",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets?event_ticker=KXHIGHNY-26JUN01&limit=100"
+    },
+    "KXHIGHNY-26JUN02-B73.5-candles": {
+      "sha256": "69086ff00f86ddbc703d61716ebab9818ac814b8513865d6fcd4f5eda68cd0c1",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN02-B73.5/candlesticks?start_ts=1780401600&end_ts=1780430400&period_interval=1"
+    },
+    "KXHIGHNY-26JUN02-B75.5-candles": {
+      "sha256": "2ab5c8305551cd2912d8bccee94149358b5bbb6096cf61db490475b7301a7901",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN02-B75.5/candlesticks?start_ts=1780401600&end_ts=1780430400&period_interval=1"
+    },
+    "KXHIGHNY-26JUN02-B77.5-candles": {
+      "sha256": "1d5fec0fa3b58734b965fb6f83166befbf83407cc3d1d46797c129ef3c604972",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN02-B77.5/candlesticks?start_ts=1780401600&end_ts=1780430400&period_interval=1"
+    },
+    "KXHIGHNY-26JUN02-B79.5-candles": {
+      "sha256": "2d30eee2723e56716634299763105d1b83a45d233ca4ccbdcbb2628c8711f451",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN02-B79.5/candlesticks?start_ts=1780401600&end_ts=1780430400&period_interval=1"
+    },
+    "KXHIGHNY-26JUN02-T73-candles": {
+      "sha256": "264fbb9424ae574b84b483c9ca2b734c5b34ee8a975bf3ca40862b104eca4749",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN02-T73/candlesticks?start_ts=1780401600&end_ts=1780430400&period_interval=1"
+    },
+    "KXHIGHNY-26JUN02-T80-candles": {
+      "sha256": "7bc63192c3e28f13971f198795d56f5ca9e72ba70f462cd6dae40f1601750ee0",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN02-T80/candlesticks?start_ts=1780401600&end_ts=1780430400&period_interval=1"
+    },
+    "KXHIGHNY-26JUN02-event": {
+      "sha256": "656c472747950834203b4c8f025dddc2655c4982a628fd0e41ff8c9be7b475a5",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXHIGHNY-26JUN02"
+    },
+    "KXHIGHNY-26JUN02-markets": {
+      "sha256": "d9290d7c3c812940a051d0195c12658ebe527a22bac5b2d51759d3e66051eef9",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets?event_ticker=KXHIGHNY-26JUN02&limit=100"
+    },
+    "KXHIGHNY-26JUN03-B76.5-candles": {
+      "sha256": "113b9b08f0ab1d22515e602f736d74ecbee7bb468ac3a19d7ed5158c613461bf",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN03-B76.5/candlesticks?start_ts=1780488000&end_ts=1780516800&period_interval=1"
+    },
+    "KXHIGHNY-26JUN03-B78.5-candles": {
+      "sha256": "8ffa2393dec2fa40c156d9adfa872ce86eee6cdf390ffd09f3f6e4dc695b118b",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN03-B78.5/candlesticks?start_ts=1780488000&end_ts=1780516800&period_interval=1"
+    },
+    "KXHIGHNY-26JUN03-B80.5-candles": {
+      "sha256": "8e34db745afed4d241df869936d4931bc3ffd1490fe43516fc2bb876e2382a8f",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN03-B80.5/candlesticks?start_ts=1780488000&end_ts=1780516800&period_interval=1"
+    },
+    "KXHIGHNY-26JUN03-B82.5-candles": {
+      "sha256": "f75b012b95a3acb708c212d167b1064a6f4479f629c6ce6c97f39b55352858d3",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN03-B82.5/candlesticks?start_ts=1780488000&end_ts=1780516800&period_interval=1"
+    },
+    "KXHIGHNY-26JUN03-T76-candles": {
+      "sha256": "031c0c3ac014ab3c4164460f5e928071ffc202e5d0197d1c2454b53db2dfeb54",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN03-T76/candlesticks?start_ts=1780488000&end_ts=1780516800&period_interval=1"
+    },
+    "KXHIGHNY-26JUN03-T83-candles": {
+      "sha256": "043223597d3a62d506b282fb4e185a50c83a241ff8c8c69bff9bbe0588a1d556",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN03-T83/candlesticks?start_ts=1780488000&end_ts=1780516800&period_interval=1"
+    },
+    "KXHIGHNY-26JUN03-event": {
+      "sha256": "b05cf7d328aeb6c59aeaa8b216e2561bf1f6ce2bc965c941c9fa55ff203642f9",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXHIGHNY-26JUN03"
+    },
+    "KXHIGHNY-26JUN03-markets": {
+      "sha256": "98b82704d361bc4a39fb397ff1430b340b3d7d2981682700b6d20b3f4d8ea53f",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets?event_ticker=KXHIGHNY-26JUN03&limit=100"
+    },
+    "KXHIGHNY-26JUN04-B82.5-candles": {
+      "sha256": "053ef9c4542845778cb39723d0e46070aded677e52572f36ca988887f65ab646",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN04-B82.5/candlesticks?start_ts=1780574400&end_ts=1780603200&period_interval=1"
+    },
+    "KXHIGHNY-26JUN04-B84.5-candles": {
+      "sha256": "5063675077b0ec1ba8b88faa31958397e039b2bc857e936f44b1da076026e035",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN04-B84.5/candlesticks?start_ts=1780574400&end_ts=1780603200&period_interval=1"
+    },
+    "KXHIGHNY-26JUN04-B86.5-candles": {
+      "sha256": "84bea6812ae37bfec4e575e499baea8c86a2aa34b351032e10d091dcede03449",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN04-B86.5/candlesticks?start_ts=1780574400&end_ts=1780603200&period_interval=1"
+    },
+    "KXHIGHNY-26JUN04-B88.5-candles": {
+      "sha256": "54c947706077cc4cec2ce7aa586266613876439666bd0d6ebfef4dfbda3915eb",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN04-B88.5/candlesticks?start_ts=1780574400&end_ts=1780603200&period_interval=1"
+    },
+    "KXHIGHNY-26JUN04-T82-candles": {
+      "sha256": "5b319b69cfd85e568cf5af4bee7eb592901101bd66fd210bef2923dde29dcb87",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN04-T82/candlesticks?start_ts=1780574400&end_ts=1780603200&period_interval=1"
+    },
+    "KXHIGHNY-26JUN04-T89-candles": {
+      "sha256": "cba406b3c993151b77af710ddaa39d4a37c54773909cca7476875c7d8cdc3228",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN04-T89/candlesticks?start_ts=1780574400&end_ts=1780603200&period_interval=1"
+    },
+    "KXHIGHNY-26JUN04-event": {
+      "sha256": "f7882066b44a54475cdb5d055e1d0e75faf4ff9f479528a404fade62df7e4c71",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXHIGHNY-26JUN04"
+    },
+    "KXHIGHNY-26JUN04-markets": {
+      "sha256": "5ee15ee7adbfc99767766f40337d26eb1a4114e47233329279e2df71ca3f2dbd",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets?event_ticker=KXHIGHNY-26JUN04&limit=100"
+    },
+    "KXHIGHNY-26JUN05-B85.5-candles": {
+      "sha256": "679cb4f6be9765e46b1c5d3259203619320133060c5f2f1d1d1d48b41078881e",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN05-B85.5/candlesticks?start_ts=1780660800&end_ts=1780689600&period_interval=1"
+    },
+    "KXHIGHNY-26JUN05-B87.5-candles": {
+      "sha256": "0849dd28014b1fa05da47905521e3c718994b4fa0a9a16c5d01be32ad56c246a",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN05-B87.5/candlesticks?start_ts=1780660800&end_ts=1780689600&period_interval=1"
+    },
+    "KXHIGHNY-26JUN05-B89.5-candles": {
+      "sha256": "3aabf74bd14c52bb9f1e1520f6c7d1d4a3d17bc78673a2c48d99936cdc12d059",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN05-B89.5/candlesticks?start_ts=1780660800&end_ts=1780689600&period_interval=1"
+    },
+    "KXHIGHNY-26JUN05-B91.5-candles": {
+      "sha256": "a727e7dc52f21acab0d2c31bd0c976529900b0b6c0ff19d2e7ee75fbc57026f2",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN05-B91.5/candlesticks?start_ts=1780660800&end_ts=1780689600&period_interval=1"
+    },
+    "KXHIGHNY-26JUN05-T85-candles": {
+      "sha256": "7f177b8cdc89376475b0b3278ff7fddbd3bdc98932aa1447c373eeeb60b39c53",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN05-T85/candlesticks?start_ts=1780660800&end_ts=1780689600&period_interval=1"
+    },
+    "KXHIGHNY-26JUN05-T92-candles": {
+      "sha256": "99304df33becdfe100614a787cb6e1bc4cdfc6f86384ac448a59d3e1b0dbbaff",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN05-T92/candlesticks?start_ts=1780660800&end_ts=1780689600&period_interval=1"
+    },
+    "KXHIGHNY-26JUN05-event": {
+      "sha256": "db2c224b391c388a9687a219f6f52ed655bcb161e74e74e9add41c1d8f4f2897",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXHIGHNY-26JUN05"
+    },
+    "KXHIGHNY-26JUN05-markets": {
+      "sha256": "d9cdf40bb78ee0da89aae1c5eb142667b21a34008142d4055c9f84aad59a2e2d",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets?event_ticker=KXHIGHNY-26JUN05&limit=100"
+    },
+    "KXHIGHNY-26JUN06-B87.5-candles": {
+      "sha256": "6bf6b0aeccc721d0eebce0926925a853af9b2e04b5ab39816e0d70f9ced587df",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN06-B87.5/candlesticks?start_ts=1780747200&end_ts=1780776000&period_interval=1"
+    },
+    "KXHIGHNY-26JUN06-B89.5-candles": {
+      "sha256": "b85ad616ef384ee835b783744fad6a1cfd7aa965297ff83e445ec61fc141a882",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN06-B89.5/candlesticks?start_ts=1780747200&end_ts=1780776000&period_interval=1"
+    },
+    "KXHIGHNY-26JUN06-B91.5-candles": {
+      "sha256": "40ab0c0c0fd2c54dad130692d19f404f5427454474ad16d4a1fc50aa4b314d69",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN06-B91.5/candlesticks?start_ts=1780747200&end_ts=1780776000&period_interval=1"
+    },
+    "KXHIGHNY-26JUN06-B93.5-candles": {
+      "sha256": "964fa33b2e7300443163141c9bb1540e66a2bdf05b8a6d586058efd98753661e",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN06-B93.5/candlesticks?start_ts=1780747200&end_ts=1780776000&period_interval=1"
+    },
+    "KXHIGHNY-26JUN06-T87-candles": {
+      "sha256": "4bce33845a45e57e0077fef63c42145016d0b007db2f3a574f1e3d46791b5017",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN06-T87/candlesticks?start_ts=1780747200&end_ts=1780776000&period_interval=1"
+    },
+    "KXHIGHNY-26JUN06-T94-candles": {
+      "sha256": "048e3846c0bf1ce817515df6e55722fe5dd36a5d7092b3b0373023a5f1fa5be9",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN06-T94/candlesticks?start_ts=1780747200&end_ts=1780776000&period_interval=1"
+    },
+    "KXHIGHNY-26JUN06-event": {
+      "sha256": "8f686356667f5b15d8bf433e9dba925050fc7739f354dbfb384af55e306d630e",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXHIGHNY-26JUN06"
+    },
+    "KXHIGHNY-26JUN06-markets": {
+      "sha256": "78ae756546e2680565f56f9815373b5debea7ce46b3a0691d7f0cc3268338457",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets?event_ticker=KXHIGHNY-26JUN06&limit=100"
+    },
+    "KXHIGHNY-26JUN07-B87.5-candles": {
+      "sha256": "27cf07357c2ec2d8a921f54c3bc9a5105091a850acb39ce93fb2b2fa6705f2d0",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN07-B87.5/candlesticks?start_ts=1780833600&end_ts=1780862400&period_interval=1"
+    },
+    "KXHIGHNY-26JUN07-B89.5-candles": {
+      "sha256": "252f94fa110ce55e1d51eba32d068c626837800daaa5f5b98ad622d6d1eac907",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN07-B89.5/candlesticks?start_ts=1780833600&end_ts=1780862400&period_interval=1"
+    },
+    "KXHIGHNY-26JUN07-B91.5-candles": {
+      "sha256": "23e0e839a64e3afa48d45e09eea7232970d9c5574ed97f415c632e6a7ef8ea9d",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN07-B91.5/candlesticks?start_ts=1780833600&end_ts=1780862400&period_interval=1"
+    },
+    "KXHIGHNY-26JUN07-B93.5-candles": {
+      "sha256": "8c28584c283e4f31757da67d3037b2f97af7f1a409c02b415f8706d54022b5de",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN07-B93.5/candlesticks?start_ts=1780833600&end_ts=1780862400&period_interval=1"
+    },
+    "KXHIGHNY-26JUN07-T87-candles": {
+      "sha256": "bbe4d7e4d4255870701df3e4fee47188eb30627ef0d222cefefcedf0e8503588",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN07-T87/candlesticks?start_ts=1780833600&end_ts=1780862400&period_interval=1"
+    },
+    "KXHIGHNY-26JUN07-T94-candles": {
+      "sha256": "5b5521baeb7309f2f4009ecf05bb715d9b9f8feed34db937fa530810f790c37a",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26JUN07-T94/candlesticks?start_ts=1780833600&end_ts=1780862400&period_interval=1"
+    },
+    "KXHIGHNY-26JUN07-event": {
+      "sha256": "b604736c3c8467bb8c6c0cfe661e0ddf0165b774f8ec5f7cd51958267dc38591",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXHIGHNY-26JUN07"
+    },
+    "KXHIGHNY-26JUN07-markets": {
+      "sha256": "f494f165c8e48e052d02f7623709712921ed5554841bf400e8b33e2b3c7424b3",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets?event_ticker=KXHIGHNY-26JUN07&limit=100"
+    },
+    "KXHIGHNY-26SEP01-B83.5-candles": {
+      "sha256": "894e0ebd9cf3375b91567c0a3293f7b57c2a3b0421416de7038ea56b7a8a76d2",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP01-B83.5/candlesticks?start_ts=1788264000&end_ts=1788292800&period_interval=1"
+    },
+    "KXHIGHNY-26SEP01-B85.5-candles": {
+      "sha256": "6960d258227e98ad413e4859b1ad1172e9095574ad9eb942ff407619c2fcf1c1",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP01-B85.5/candlesticks?start_ts=1788264000&end_ts=1788292800&period_interval=1"
+    },
+    "KXHIGHNY-26SEP01-B87.5-candles": {
+      "sha256": "406d92627971933f19e79d6c6cd968c03130d7139c2ad3400a4a66f8fd861ff6",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP01-B87.5/candlesticks?start_ts=1788264000&end_ts=1788292800&period_interval=1"
+    },
+    "KXHIGHNY-26SEP01-B89.5-candles": {
+      "sha256": "f423657abe1c30cec4dee35bfd775f49efccb33a197a8fcd426fc26adf34340f",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP01-B89.5/candlesticks?start_ts=1788264000&end_ts=1788292800&period_interval=1"
+    },
+    "KXHIGHNY-26SEP01-T83-candles": {
+      "sha256": "59c7be5e5315e6181dca43626ef93a0eef1eff0587d2bcba78cb9a74dc7c8dae",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP01-T83/candlesticks?start_ts=1788264000&end_ts=1788292800&period_interval=1"
+    },
+    "KXHIGHNY-26SEP01-T90-candles": {
+      "sha256": "06e1078e95c06b88503fe87634b09ceece01c3badbf95e951ef6b0e9949f7eba",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP01-T90/candlesticks?start_ts=1788264000&end_ts=1788292800&period_interval=1"
+    },
+    "KXHIGHNY-26SEP01-event": {
+      "sha256": "67520d5e5aba52558d41a98f95542278b10c08f799b573cac80fda94ccbdd745",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXHIGHNY-26SEP01"
+    },
+    "KXHIGHNY-26SEP01-markets": {
+      "sha256": "0d308926f4b7e1536a22629b873310e3a7b2029921955cb2a8301292af5fa049",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets?event_ticker=KXHIGHNY-26SEP01&limit=100"
+    },
+    "KXHIGHNY-26SEP02-B75.5-candles": {
+      "sha256": "9605406f36e9f170e9b82fb136ad127cbc24b1b6cfd8423179cd0f5e4928e3c1",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP02-B75.5/candlesticks?start_ts=1788350400&end_ts=1788379200&period_interval=1"
+    },
+    "KXHIGHNY-26SEP02-B77.5-candles": {
+      "sha256": "dc18915092dbb1cc4998f1c2298df3234a04daf792caa0eeb64263d20b9b00fa",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP02-B77.5/candlesticks?start_ts=1788350400&end_ts=1788379200&period_interval=1"
+    },
+    "KXHIGHNY-26SEP02-B79.5-candles": {
+      "sha256": "433ccd23454a9d22189896d221a9a991747c8a0b94518662a550b94fc6ffc045",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP02-B79.5/candlesticks?start_ts=1788350400&end_ts=1788379200&period_interval=1"
+    },
+    "KXHIGHNY-26SEP02-B81.5-candles": {
+      "sha256": "b0f90e0edab0739698d3fcef1b2f4105bfce13813ffdf01109526264326089f3",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP02-B81.5/candlesticks?start_ts=1788350400&end_ts=1788379200&period_interval=1"
+    },
+    "KXHIGHNY-26SEP02-T75-candles": {
+      "sha256": "c504447996a13c138dc1994189f5ea63cf575799ee81346dfae275206d26be00",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP02-T75/candlesticks?start_ts=1788350400&end_ts=1788379200&period_interval=1"
+    },
+    "KXHIGHNY-26SEP02-T82-candles": {
+      "sha256": "ef365c8bcd4566463a43a7fba35b8f6ff3fd316e60ed7b746bc54eae911c0615",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP02-T82/candlesticks?start_ts=1788350400&end_ts=1788379200&period_interval=1"
+    },
+    "KXHIGHNY-26SEP02-event": {
+      "sha256": "239942abcd926b10f28acbc67510deeb82b9d4b0fbe9d3df9a755d7d0a8cf083",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXHIGHNY-26SEP02"
+    },
+    "KXHIGHNY-26SEP02-markets": {
+      "sha256": "117fe8174b8047a1b417843d75ec1eeb801aeed4f93d816d6d0c1258b10eb8c4",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets?event_ticker=KXHIGHNY-26SEP02&limit=100"
+    },
+    "KXHIGHNY-26SEP03-B83.5-candles": {
+      "sha256": "59dd5a0c7e17c9e04087cc532577d868b653a2d62a546ff846add501dae56ede",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP03-B83.5/candlesticks?start_ts=1788436800&end_ts=1788465600&period_interval=1"
+    },
+    "KXHIGHNY-26SEP03-B85.5-candles": {
+      "sha256": "dd0116a284ec4f7211700dff35437e30011c6f0d658af190155c28fc9f1c931f",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP03-B85.5/candlesticks?start_ts=1788436800&end_ts=1788465600&period_interval=1"
+    },
+    "KXHIGHNY-26SEP03-B87.5-candles": {
+      "sha256": "5c4b69c29ff38f588ea2eab5c4671fa12c85df20dcb8e59f8978e502d90de44d",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP03-B87.5/candlesticks?start_ts=1788436800&end_ts=1788465600&period_interval=1"
+    },
+    "KXHIGHNY-26SEP03-B89.5-candles": {
+      "sha256": "0cb7107b71b4a0444e6fc7980ab8562b95ef6006f3906dc9b8f49317d8de9e2b",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP03-B89.5/candlesticks?start_ts=1788436800&end_ts=1788465600&period_interval=1"
+    },
+    "KXHIGHNY-26SEP03-T83-candles": {
+      "sha256": "e7451b8a7e400d2a2f0e35c74fbedff0ae55d128ac05776dd4bbd0d084f52a77",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP03-T83/candlesticks?start_ts=1788436800&end_ts=1788465600&period_interval=1"
+    },
+    "KXHIGHNY-26SEP03-T90-candles": {
+      "sha256": "7c160697ea496c6880c37407eb9fff1e2e9601e665229a2124da0d9656eb35bf",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP03-T90/candlesticks?start_ts=1788436800&end_ts=1788465600&period_interval=1"
+    },
+    "KXHIGHNY-26SEP03-event": {
+      "sha256": "cf8dc31262905afa44752351dbf878afb477a79f557a27f2a563582c25bc1ea5",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXHIGHNY-26SEP03"
+    },
+    "KXHIGHNY-26SEP03-markets": {
+      "sha256": "fa29936553def89138a59edb643b805cb4613961cba2b53d6890b992b34aa56b",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets?event_ticker=KXHIGHNY-26SEP03&limit=100"
+    },
+    "KXHIGHNY-26SEP04-B82.5-candles": {
+      "sha256": "5d857ad77054812371546725a95fdefa073000fcabdd837177afec8328a55cfb",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP04-B82.5/candlesticks?start_ts=1788523200&end_ts=1788552000&period_interval=1"
+    },
+    "KXHIGHNY-26SEP04-B84.5-candles": {
+      "sha256": "fdfe75128e7cb0365a21b987d687e8d994a27cb678dd567ae399914ce9242645",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP04-B84.5/candlesticks?start_ts=1788523200&end_ts=1788552000&period_interval=1"
+    },
+    "KXHIGHNY-26SEP04-B86.5-candles": {
+      "sha256": "59bee86a9c509077f86671a7b32306ba144e372f3879d7ed718701bd35b0af27",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP04-B86.5/candlesticks?start_ts=1788523200&end_ts=1788552000&period_interval=1"
+    },
+    "KXHIGHNY-26SEP04-B88.5-candles": {
+      "sha256": "2b72cbd184546288094ae05c8fccd798f001f8dede2e0fee0c4badab8a674455",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP04-B88.5/candlesticks?start_ts=1788523200&end_ts=1788552000&period_interval=1"
+    },
+    "KXHIGHNY-26SEP04-T82-candles": {
+      "sha256": "a26a20734486780d5c485a2fce87488a9527b8d149b68eb68da664b5101ef2cc",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP04-T82/candlesticks?start_ts=1788523200&end_ts=1788552000&period_interval=1"
+    },
+    "KXHIGHNY-26SEP04-T89-candles": {
+      "sha256": "481b50a1f891749bba0231a055f1a35de66e09b0905182c3b76c09503d398029",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP04-T89/candlesticks?start_ts=1788523200&end_ts=1788552000&period_interval=1"
+    },
+    "KXHIGHNY-26SEP04-event": {
+      "sha256": "de9449c007d7ca91ecd6521fb0423471c4b8996f208d60391808e60ebb770d6e",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXHIGHNY-26SEP04"
+    },
+    "KXHIGHNY-26SEP04-markets": {
+      "sha256": "b62cf3753abea2c7fec67791f20d82c99a797a5cc331abaf086c4764134bf785",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets?event_ticker=KXHIGHNY-26SEP04&limit=100"
+    },
+    "KXHIGHNY-26SEP05-B79.5-candles": {
+      "sha256": "5c13abb4c4dc01e7a0f8e738687f802ca83b15de359c22df3f20ca63dde05f51",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP05-B79.5/candlesticks?start_ts=1788609600&end_ts=1788638400&period_interval=1"
+    },
+    "KXHIGHNY-26SEP05-B81.5-candles": {
+      "sha256": "0ff4c5dcd5aab15fdbda951cc29e77ef36e54ed2dba79ff3d5e5038de913401e",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP05-B81.5/candlesticks?start_ts=1788609600&end_ts=1788638400&period_interval=1"
+    },
+    "KXHIGHNY-26SEP05-B83.5-candles": {
+      "sha256": "ab2b61dbc1ab505dab25b9757976e55643db76d0169be79add768c230d9cbdd3",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP05-B83.5/candlesticks?start_ts=1788609600&end_ts=1788638400&period_interval=1"
+    },
+    "KXHIGHNY-26SEP05-B85.5-candles": {
+      "sha256": "09ca73f6767e0952fd7d3f5ada8ebe797510f88b98e3c89a8f4c3b5889963cb9",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP05-B85.5/candlesticks?start_ts=1788609600&end_ts=1788638400&period_interval=1"
+    },
+    "KXHIGHNY-26SEP05-T79-candles": {
+      "sha256": "cc722b22a6304522d0cbb9ac09d7c6727da5a223c1ebefcdb3d0a0dd751daef9",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP05-T79/candlesticks?start_ts=1788609600&end_ts=1788638400&period_interval=1"
+    },
+    "KXHIGHNY-26SEP05-T86-candles": {
+      "sha256": "06fe423663edd4c5800cdaf37f7fd006c170b4cb37f5c625627f1e13df6fb751",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP05-T86/candlesticks?start_ts=1788609600&end_ts=1788638400&period_interval=1"
+    },
+    "KXHIGHNY-26SEP05-event": {
+      "sha256": "a9c5f18b5bf351931714cd544e2958c398739403f2db2216bd3c4887821c700d",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXHIGHNY-26SEP05"
+    },
+    "KXHIGHNY-26SEP05-markets": {
+      "sha256": "d3e02e423ea8e8f911aa6d5841be29b296aebba4eb78ac5840a0e7af116b6351",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets?event_ticker=KXHIGHNY-26SEP05&limit=100"
+    },
+    "KXHIGHNY-26SEP06-B73.5-candles": {
+      "sha256": "55c2df8aa7b5e174e85b0a66ee4612b4691e58cba0ee20ba030465ffe7e6f59e",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP06-B73.5/candlesticks?start_ts=1788696000&end_ts=1788724800&period_interval=1"
+    },
+    "KXHIGHNY-26SEP06-B75.5-candles": {
+      "sha256": "fb9c4d55af19b80a25ba5d84fb70d8c76308fa8b2cce424ad7ab516a5007e9f2",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP06-B75.5/candlesticks?start_ts=1788696000&end_ts=1788724800&period_interval=1"
+    },
+    "KXHIGHNY-26SEP06-B77.5-candles": {
+      "sha256": "476cacd555900fefa0447178e8935305f4944e6c90e451b4065e7271d5a02cd8",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP06-B77.5/candlesticks?start_ts=1788696000&end_ts=1788724800&period_interval=1"
+    },
+    "KXHIGHNY-26SEP06-B79.5-candles": {
+      "sha256": "1c1ff88e786e87fec09a747b8999466c8b69d9d0642df666775b5651939ed38b",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP06-B79.5/candlesticks?start_ts=1788696000&end_ts=1788724800&period_interval=1"
+    },
+    "KXHIGHNY-26SEP06-T73-candles": {
+      "sha256": "60ede13d2db3cfd12d3cf75b8a5c7857cc6214ebaf7059d3f03c0167aecfd497",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP06-T73/candlesticks?start_ts=1788696000&end_ts=1788724800&period_interval=1"
+    },
+    "KXHIGHNY-26SEP06-T80-candles": {
+      "sha256": "1b7c1ce7d3bd824313f5930e94438c2d1508746756b39951a7a7809f6785b0d4",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP06-T80/candlesticks?start_ts=1788696000&end_ts=1788724800&period_interval=1"
+    },
+    "KXHIGHNY-26SEP06-event": {
+      "sha256": "c29d48a735c92c675a34550924cd9fc1ad41b9a62a58a85eb91503118a6f5e03",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXHIGHNY-26SEP06"
+    },
+    "KXHIGHNY-26SEP06-markets": {
+      "sha256": "79aceb5bc20f2d0803d2d4a16b881bfe04ee0e3f94bfb37567304858855d9393",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets?event_ticker=KXHIGHNY-26SEP06&limit=100"
+    },
+    "KXHIGHNY-26SEP07-B77.5-candles": {
+      "sha256": "f8b813cd7e8d93f4787d548f2cc0ebf23f664498187873ebe8d24970db5a49a0",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP07-B77.5/candlesticks?start_ts=1788782400&end_ts=1788811200&period_interval=1"
+    },
+    "KXHIGHNY-26SEP07-B79.5-candles": {
+      "sha256": "7c22738a29b74aa9a068e5330ee76e20b824d013ef8745b01886563d1c399e03",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP07-B79.5/candlesticks?start_ts=1788782400&end_ts=1788811200&period_interval=1"
+    },
+    "KXHIGHNY-26SEP07-B81.5-candles": {
+      "sha256": "cbf28f51a8778a057df69afa0965803896557a4cc0d0f15fdd9b811e8d59c4d9",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP07-B81.5/candlesticks?start_ts=1788782400&end_ts=1788811200&period_interval=1"
+    },
+    "KXHIGHNY-26SEP07-B83.5-candles": {
+      "sha256": "7c70e8875fa754714905f922b16b792d0bb8546f8b1870375b25e25affb6f75d",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP07-B83.5/candlesticks?start_ts=1788782400&end_ts=1788811200&period_interval=1"
+    },
+    "KXHIGHNY-26SEP07-T77-candles": {
+      "sha256": "b7de7a4166ef4205546134126c9d2639d817fa321749e58cb88d8503b180845a",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP07-T77/candlesticks?start_ts=1788782400&end_ts=1788811200&period_interval=1"
+    },
+    "KXHIGHNY-26SEP07-T84-candles": {
+      "sha256": "c83356fb870b76594aff352825a7d3215413f40db86daeaaa3e378b0d3268858",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets/KXHIGHNY-26SEP07-T84/candlesticks?start_ts=1788782400&end_ts=1788811200&period_interval=1"
+    },
+    "KXHIGHNY-26SEP07-event": {
+      "sha256": "120de358d7e64d9633a3923b34a96ee266da18e08cec4f2ee3303f8b8bfa4d87",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/events/KXHIGHNY-26SEP07"
+    },
+    "KXHIGHNY-26SEP07-markets": {
+      "sha256": "48d1c394641483bd16a53ce9894a2bd97a2b1e1408e8e8fde6af514118c285e5",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/historical/markets?event_ticker=KXHIGHNY-26SEP07&limit=100"
+    },
+    "KXHIGHNY-fee-history": {
+      "sha256": "6780c8eb7edbb5e1ca3b15166f17cef054befacb2cc8f4bc479c54074a9a2c18",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/series/fee_changes?series_ticker=KXHIGHNY&show_historical=true"
+    }
+  },
+  "weeks": {
+    "2026-06": {
+      "eligible_no_minutes": 0,
+      "eligible_yes_minutes": 822,
+      "positive_stress_days": 0
+    },
+    "2026-09": {
+      "eligible_no_minutes": 0,
+      "eligible_yes_minutes": 364,
+      "positive_stress_days": 0
+    }
+  }
+}
