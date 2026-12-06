@@ -1,0 +1,572 @@
+{
+  "advanced": false,
+  "daily": {
+    "2023/ETH-USD": {
+      "2023-01-01": {
+        "imbalance_bps": -0.004843654560807675,
+        "last_trade_bps": -0.008116206344660905,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": 0.003272551783853229,
+        "quoted_spread_bps": 0.37178058663519203,
+        "triggers": 1519
+      },
+      "2023-03-01": {
+        "imbalance_bps": 0.15584331547432206,
+        "last_trade_bps": 0.11739414641350125,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": 0.03844916906082082,
+        "quoted_spread_bps": 0.2583947883953903,
+        "triggers": 1744
+      },
+      "2023-05-01": {
+        "imbalance_bps": -0.028143944836083894,
+        "last_trade_bps": -0.027394121159306638,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": -0.0007498236767772557,
+        "quoted_spread_bps": 0.6385582600275873,
+        "triggers": 1532
+      },
+      "2023-07-01": {
+        "imbalance_bps": 0.009345104353787647,
+        "last_trade_bps": -0.02451244122618285,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": 0.0338575455799705,
+        "quoted_spread_bps": 0.25378607422722654,
+        "triggers": 1264
+      },
+      "2023-09-01": {
+        "imbalance_bps": -0.021693141901835723,
+        "last_trade_bps": -0.014453076883116277,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": -0.007240065018719446,
+        "quoted_spread_bps": 0.20739928170096092,
+        "triggers": 1085
+      },
+      "2023-11-01": {
+        "imbalance_bps": -0.0008365316557835479,
+        "last_trade_bps": 0.05610542888028621,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": -0.05694196053606975,
+        "quoted_spread_bps": 0.3453824506284289,
+        "triggers": 1263
+      }
+    },
+    "2023/SOL-USD": {
+      "2023-01-01": {
+        "imbalance_bps": -0.38705139910848757,
+        "last_trade_bps": 0.2914285067507741,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": -0.6784799058592618,
+        "quoted_spread_bps": 10.111425486851845,
+        "triggers": 209
+      },
+      "2023-03-01": {
+        "imbalance_bps": 0.07210498797248613,
+        "last_trade_bps": 0.23854027297389815,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": -0.16643528500141203,
+        "quoted_spread_bps": 5.669961616402499,
+        "triggers": 167
+      },
+      "2023-05-01": {
+        "imbalance_bps": 0.6808056264577843,
+        "last_trade_bps": 0.8587333723282174,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": -0.17792774587043308,
+        "quoted_spread_bps": 5.735905315904914,
+        "triggers": 209
+      },
+      "2023-07-01": {
+        "imbalance_bps": -0.24473200330776465,
+        "last_trade_bps": -0.022265185377682815,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": -0.22246681793008186,
+        "quoted_spread_bps": 7.167176074990985,
+        "triggers": 122
+      },
+      "2023-09-01": {
+        "imbalance_bps": 0.145885719907957,
+        "last_trade_bps": 0.4062268471617245,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": -0.2603411272537675,
+        "quoted_spread_bps": 5.2704250605288845,
+        "triggers": 241
+      },
+      "2023-11-01": {
+        "imbalance_bps": -0.5246896879321802,
+        "last_trade_bps": 0.457713680073876,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": -0.9824033680060562,
+        "quoted_spread_bps": 3.4912772250114448,
+        "triggers": 1086
+      }
+    },
+    "2024/ETH-USD": {
+      "2024-01-01": {
+        "imbalance_bps": 0.08104052313859719,
+        "last_trade_bps": 0.01402283633043483,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": 0.06701768680816236,
+        "quoted_spread_bps": 0.583968081280738,
+        "triggers": 1029
+      },
+      "2024-03-01": {
+        "imbalance_bps": -0.038526605429156396,
+        "last_trade_bps": -0.014127482546866181,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": -0.02439912288229022,
+        "quoted_spread_bps": 0.7430691224640612,
+        "triggers": 1685
+      },
+      "2024-05-01": {
+        "imbalance_bps": -0.06376260529071362,
+        "last_trade_bps": -0.2181733732313302,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": 0.1544107679406166,
+        "quoted_spread_bps": 0.5610876747170919,
+        "triggers": 1675
+      },
+      "2024-07-01": {
+        "imbalance_bps": -0.06940017844557539,
+        "last_trade_bps": 0.10026603375774408,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": -0.16966621220331948,
+        "quoted_spread_bps": 0.1463478669083435,
+        "triggers": 1338
+      },
+      "2024-09-01": {
+        "imbalance_bps": 0.11354915966836254,
+        "last_trade_bps": -0.09642736134723053,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": 0.20997652101559305,
+        "quoted_spread_bps": 0.9113804593786675,
+        "triggers": 1121
+      },
+      "2024-11-01": {
+        "imbalance_bps": -0.005243942083989848,
+        "last_trade_bps": -0.008642208433006492,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": 0.0033982663490166446,
+        "quoted_spread_bps": 0.5044642382995448,
+        "triggers": 1545
+      }
+    },
+    "2024/SOL-USD": {
+      "2024-01-01": {
+        "imbalance_bps": -0.1637843163018474,
+        "last_trade_bps": 0.197214766044049,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": -0.3609990823458964,
+        "quoted_spread_bps": 1.8875460935604635,
+        "triggers": 626
+      },
+      "2024-03-01": {
+        "imbalance_bps": 0.08303310058765587,
+        "last_trade_bps": 0.16558211442702053,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": -0.08254901383936468,
+        "quoted_spread_bps": 2.572626789085144,
+        "triggers": 1307
+      },
+      "2024-05-01": {
+        "imbalance_bps": -0.16033060381865066,
+        "last_trade_bps": 0.10707371970263273,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": -0.2674043235212834,
+        "quoted_spread_bps": 1.9149566452535876,
+        "triggers": 1344
+      },
+      "2024-07-01": {
+        "imbalance_bps": -0.00021077011586510428,
+        "last_trade_bps": 0.10812413720758235,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": -0.10833490732344746,
+        "quoted_spread_bps": 0.8343713960053573,
+        "triggers": 1211
+      },
+      "2024-09-01": {
+        "imbalance_bps": 0.02609592888497259,
+        "last_trade_bps": -0.06087387999752648,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": 0.08696980888249906,
+        "quoted_spread_bps": 0.9788369010271575,
+        "triggers": 1072
+      },
+      "2024-11-01": {
+        "imbalance_bps": 0.05560767124644991,
+        "last_trade_bps": 0.01780087743667445,
+        "no_direction_bps": 0.0,
+        "paired_improvement_bps": 0.03780679380977546,
+        "quoted_spread_bps": 0.9466947574770461,
+        "triggers": 1050
+      }
+    }
+  },
+  "groups": {
+    "2023/ETH-USD": {
+      "coverage_days": 6,
+      "imbalance_bps": 0.024804962635769177,
+      "last_trade_bps": 0.020772561298831173,
+      "no_direction_bps": 0.0,
+      "paired_improvement_bps": 0.004032401336938003,
+      "passes": false,
+      "quoted_spread_bps": 0.3539524598590631,
+      "triggers": 8407
+    },
+    "2023/SOL-USD": {
+      "coverage_days": 6,
+      "imbalance_bps": -0.24143347123533387,
+      "last_trade_bps": 0.42894859017909437,
+      "no_direction_bps": 0.0,
+      "paired_improvement_bps": -0.6703820614144282,
+      "passes": false,
+      "quoted_spread_bps": 5.012325818492709,
+      "triggers": 2034
+    },
+    "2024/ETH-USD": {
+      "coverage_days": 6,
+      "imbalance_bps": -0.00738707458503123,
+      "last_trade_bps": -0.04314393430255082,
+      "no_direction_bps": 0.0,
+      "paired_improvement_bps": 0.035756859717519594,
+      "passes": false,
+      "quoted_spread_bps": 0.5706737365900868,
+      "triggers": 8393
+    },
+    "2024/SOL-USD": {
+      "coverage_days": 6,
+      "imbalance_bps": -0.01866587036399491,
+      "last_trade_bps": 0.08595337344774145,
+      "no_direction_bps": 0.0,
+      "paired_improvement_bps": -0.10461924381173636,
+      "passes": false,
+      "quoted_spread_bps": 1.538804116934713,
+      "triggers": 6610
+    }
+  },
+  "numpy_version": "2.5.5",
+  "pooled_intervals_95pct_bps": {
+    "imbalance_bps": [
+      -0.12495073764387755,
+      0.07914831717723309
+    ],
+    "paired_improvement_bps": [
+      -0.25594872110143063,
+      -0.051455728361257634
+    ]
+  },
+  "sources": {
+    "2023-01-01/ETH-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 1892223,
+      "sha256": "7afcd73951b5206cd61de8c455e5e0e586973a75a8ac11e424b9b47e83b6d43e",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2023/01/01/ETH-USD.csv.gz"
+    },
+    "2023-01-01/ETH-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 247688,
+      "sha256": "5751b36e6ea70bb1a79337c95742f2f76f652151148bd5ff45908cd033363269",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2023/01/01/ETH-USD.csv.gz"
+    },
+    "2023-01-01/SOL-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 914450,
+      "sha256": "8dc5d31f065942a7e375e96fee7933dd3b801e20eea1a06cf0ddc47966cae34e",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2023/01/01/SOL-USD.csv.gz"
+    },
+    "2023-01-01/SOL-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 37495,
+      "sha256": "0483c7dac4ec31d24dc264913dd4083557847ffa6d3c8ab684124159c376f9b1",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2023/01/01/SOL-USD.csv.gz"
+    },
+    "2023-03-01/ETH-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 3345650,
+      "sha256": "9df56e8080f3b59441b701e106e410694ad504e326de1f381e99c0b5b01a4f28",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2023/03/01/ETH-USD.csv.gz"
+    },
+    "2023-03-01/ETH-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 335479,
+      "sha256": "3e18b9e35dce1bff4a439a0c8eaf1cd6e1dc73645396f7f16ef4f7689349b4b5",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2023/03/01/ETH-USD.csv.gz"
+    },
+    "2023-03-01/SOL-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 931715,
+      "sha256": "de7417879ed4bd5726e0f389d562911175cc176e692c5f2c51f53682ed6d9ba6",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2023/03/01/SOL-USD.csv.gz"
+    },
+    "2023-03-01/SOL-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 31305,
+      "sha256": "d03e6c09182999d09ba8a7ee1dd49f0195dfe5f07583860a40b3f1c50f082b4f",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2023/03/01/SOL-USD.csv.gz"
+    },
+    "2023-05-01/ETH-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 3817176,
+      "sha256": "3c66b037ec017d92d400e9afe96af81347a30e290a2b8943318065dbf1b3ea42",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2023/05/01/ETH-USD.csv.gz"
+    },
+    "2023-05-01/ETH-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 256189,
+      "sha256": "50205f2c9d7d698acce59ca4d78a8d4fd458a735af7d54640cde8375aaa341ab",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2023/05/01/ETH-USD.csv.gz"
+    },
+    "2023-05-01/SOL-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 538530,
+      "sha256": "adca8f6e928197022f4f4da447fe3a7c08968a06c20c190cd5a9c9803cbfd966",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2023/05/01/SOL-USD.csv.gz"
+    },
+    "2023-05-01/SOL-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 42101,
+      "sha256": "932ac4f87a02f31aaa0eaf235662d851bf3bdda60bb5c3ad1d886a7287c4f6cc",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2023/05/01/SOL-USD.csv.gz"
+    },
+    "2023-07-01/ETH-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 1964380,
+      "sha256": "d86652a7a62b8eb2fe4e58a430e143760c29407f5c1ef4bfc8d1f387ec209380",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2023/07/01/ETH-USD.csv.gz"
+    },
+    "2023-07-01/ETH-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 148638,
+      "sha256": "45d2ef26f1e435db457f76d9dfde44a16a772520972c3012685639b5863aa13a",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2023/07/01/ETH-USD.csv.gz"
+    },
+    "2023-07-01/SOL-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 469384,
+      "sha256": "65b55b80a6eb3d76e9a898400f6cb3e2d22e947c280b93fcce88e995c114a3cb",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2023/07/01/SOL-USD.csv.gz"
+    },
+    "2023-07-01/SOL-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 28742,
+      "sha256": "8374d3e20272850bfc436d32546507681f7f623f281af50a7411cfd1520d865e",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2023/07/01/SOL-USD.csv.gz"
+    },
+    "2023-09-01/ETH-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 2687011,
+      "sha256": "97a233f255e18e481349d84292254471841725726f1b4b6a294ca17044bca2b7",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2023/09/01/ETH-USD.csv.gz"
+    },
+    "2023-09-01/ETH-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 147297,
+      "sha256": "648dfaf3a7ba1fb6103cc791d6320dd077c6f6d6af894e59ffbf6445264407ff",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2023/09/01/ETH-USD.csv.gz"
+    },
+    "2023-09-01/SOL-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 397635,
+      "sha256": "df7775f737fb8d2ce9fd16e265f5ef2b526a3c394f3a079ab632be51e251c761",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2023/09/01/SOL-USD.csv.gz"
+    },
+    "2023-09-01/SOL-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 40629,
+      "sha256": "776948ca850382a68475d49e7b241869195d36cb1f6e52ede101a0d63e6f3188",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2023/09/01/SOL-USD.csv.gz"
+    },
+    "2023-11-01/ETH-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 5793906,
+      "sha256": "51b64da3274cabcbc17b07e97b188c6c37eef7541a3cd820be9c59c020ffb0b9",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2023/11/01/ETH-USD.csv.gz"
+    },
+    "2023-11-01/ETH-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 195553,
+      "sha256": "193dbe7758ac22cc851eca5c8aa42e6e624ad6a386d3111658e1f553aad6e3f6",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2023/11/01/ETH-USD.csv.gz"
+    },
+    "2023-11-01/SOL-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 2761026,
+      "sha256": "c3f304c41bf59321cf66c15eeba8fea013b9bc5493c97a4a87a3578cf0a42758",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2023/11/01/SOL-USD.csv.gz"
+    },
+    "2023-11-01/SOL-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 246756,
+      "sha256": "6b5612b5dd80cd1034eb3647c6f294230a4f970e42e2d71fbd443d0f76daea10",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2023/11/01/SOL-USD.csv.gz"
+    },
+    "2024-01-01/ETH-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 2724607,
+      "sha256": "e58ac96e2963a61cd75860b1eac286b2f823213d39e9787e209b9f33e9182a3e",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2024/01/01/ETH-USD.csv.gz"
+    },
+    "2024-01-01/ETH-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 128211,
+      "sha256": "5a962e61fd8c5aec5781d911a4fc41e66c419afbeb9ced1cccefa03e84e3d47e",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2024/01/01/ETH-USD.csv.gz"
+    },
+    "2024-01-01/SOL-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 1860443,
+      "sha256": "bf0bd8261baeab0350280da94ef3c98565da3f8415fa1b99919e796631d7e8bb",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2024/01/01/SOL-USD.csv.gz"
+    },
+    "2024-01-01/SOL-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 89711,
+      "sha256": "bbd44114d432db1678d59ba134ef8a1d4f68e8f0b17df6d1d2483d7c1fe653d4",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2024/01/01/SOL-USD.csv.gz"
+    },
+    "2024-03-01/ETH-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 7784215,
+      "sha256": "6d0ac791c55a2f8f81f2d6ce7434df6e565738dd5c10a90b85482551cb91a710",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2024/03/01/ETH-USD.csv.gz"
+    },
+    "2024-03-01/ETH-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 297279,
+      "sha256": "afb2bc7bcf7136b54e0b83b6224cfe5c63afee3e69b3df106acf340dc565f2a6",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2024/03/01/ETH-USD.csv.gz"
+    },
+    "2024-03-01/SOL-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 2708119,
+      "sha256": "97590b5082c9ef856ab319a92652f353d3f5cec99240787b657e58724f09a6fb",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2024/03/01/SOL-USD.csv.gz"
+    },
+    "2024-03-01/SOL-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 185367,
+      "sha256": "01f78fa43657c60aceb68f48283eeea7c45c3dde411e9559638ea95d78c4147c",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2024/03/01/SOL-USD.csv.gz"
+    },
+    "2024-05-01/ETH-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 10854775,
+      "sha256": "f52be7f70bea46e3c82e4c7f5855ff383315d5907fb5c7fa29c8590d693a3887",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2024/05/01/ETH-USD.csv.gz"
+    },
+    "2024-05-01/ETH-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 365846,
+      "sha256": "775d13c833aef2673d3df7c59d9f266e97a936b0d2c3b2eb0bbeaa578635f3c9",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2024/05/01/ETH-USD.csv.gz"
+    },
+    "2024-05-01/SOL-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 3214887,
+      "sha256": "383de6c62fb84e785c4190bdfb4cf3ce96c6434deecf55f6ef2842964821afcf",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2024/05/01/SOL-USD.csv.gz"
+    },
+    "2024-05-01/SOL-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 189321,
+      "sha256": "b2d81fa4538e866019668e1a2228d6a641520b9b9eabf90e6ce8706d4d67a25d",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2024/05/01/SOL-USD.csv.gz"
+    },
+    "2024-07-01/ETH-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 2853725,
+      "sha256": "39892adba812a6d5b2e576eb39b93e2609bc9c9eb9fcfc0affa64c214ca1602c",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2024/07/01/ETH-USD.csv.gz"
+    },
+    "2024-07-01/ETH-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 209567,
+      "sha256": "8dd2554274a409750eed5284f0e23b14d4ad1b0c9f2e545c14dfa65dfeaef53c",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2024/07/01/ETH-USD.csv.gz"
+    },
+    "2024-07-01/SOL-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 2586539,
+      "sha256": "6360506029018cbf94a611cc1e8dbdaf90f2c45c7814681a68b74ed09d4f3465",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2024/07/01/SOL-USD.csv.gz"
+    },
+    "2024-07-01/SOL-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 225402,
+      "sha256": "8eaa178942562e385bbd78446251b5560d63d3494bb3cd020cce8a504932f0b3",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2024/07/01/SOL-USD.csv.gz"
+    },
+    "2024-09-01/ETH-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 5247258,
+      "sha256": "873382363f5ac0e8a2850f40f301612e708ba53ce0ad01d3b191a4d3beb9c9d6",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2024/09/01/ETH-USD.csv.gz"
+    },
+    "2024-09-01/ETH-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 137925,
+      "sha256": "4257002952c6afc8745b5db7122c6355d5207fea0753874c9d5a3bed70e6ae13",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2024/09/01/ETH-USD.csv.gz"
+    },
+    "2024-09-01/SOL-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 2031984,
+      "sha256": "18e8bb1468e5f37eb10192b775c2c93aaccd4d5c5e2573d2e0578abd80dca23a",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2024/09/01/SOL-USD.csv.gz"
+    },
+    "2024-09-01/SOL-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 151874,
+      "sha256": "66f742a0326a6d130e0765b9e30ddf4bff87fe47dc9fc611834b5e5deeda52a6",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2024/09/01/SOL-USD.csv.gz"
+    },
+    "2024-11-01/ETH-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 6564591,
+      "sha256": "1c5e20a057be2928720c1bee5c4b4890e2cf7d5c75081d85b9ba0ee098468145",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2024/11/01/ETH-USD.csv.gz"
+    },
+    "2024-11-01/ETH-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 238843,
+      "sha256": "aae8f1c10f80b194787d0f503a7847158cd00416e4f19c44b6dfb71081b86a64",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2024/11/01/ETH-USD.csv.gz"
+    },
+    "2024-11-01/SOL-USD/quotes": {
+      "invalid_quotes": 0,
+      "outside_capture_day": 0,
+      "rows": 1093605,
+      "sha256": "74aaac31733ec3f590168ef8b55d6bc6f8d29e8db739e1a7b92e500395ed51b5",
+      "url": "https://datasets.tardis.dev/v1/coinbase/quotes/2024/11/01/SOL-USD.csv.gz"
+    },
+    "2024-11-01/SOL-USD/trades": {
+      "outside_capture_day": 0,
+      "rows": 160074,
+      "sha256": "1e53e12b03fc66a4d99be0792518c4ee2e16c43627f4515b39c126b75e5c7712",
+      "url": "https://datasets.tardis.dev/v1/coinbase/trades/2024/11/01/SOL-USD.csv.gz"
+    }
+  }
+}

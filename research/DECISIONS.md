@@ -30,3 +30,9 @@ GitHub authenticated as `danmancs`, but the initial API request to create a fork
 **Date:** 2026-12-06
 
 GitHub confirmed that `danmancs/ai-trading-strategy-agents` is a fork of `roan-maverick/ai-trading-strategy-agents` and that its `main` branch points to upstream commit `545c176` before publication. Use this fork for Quant Research Lab work.
+
+## Reject the fixed E0011 flow filter
+
+**Date:** 2026-12-06
+
+The preregistered Coinbase screen failed its development gate for ETH-USD and SOL-USD in both windows. A separate queue and fill model is unwarranted for this rule. The 2025 data remain reserved. [Experiment report](experiments/E0011-flow-markouts.md).
