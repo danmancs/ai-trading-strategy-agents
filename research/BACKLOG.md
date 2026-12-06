@@ -18,7 +18,7 @@ Priority order is a decision, not a promise that every item will be performed.
 | E0012 | P1 | Cross-asset ETF trend and rotation | [Development complete](experiments/E0012-cross-asset-etf.md). Neither rule advanced. Original commodity/T-bill variant awaits suitable OHLC. |
 | E0013 | P1 | Volatility futures calendar carry | [Development complete](experiments/E0013-vix-calendar-carry.md). The fixed contango filter failed in both windows. |
 | E0014 | P1 | ETF overnight versus daytime returns | [Development complete](experiments/E0014-etf-overnight.md). Reject the fixed daily schedule after stress costs and drawdown checks. |
-| E0015 | P1 | SuperTrend EMA confirmation | Test the article's proposed filter at equal exposure against SuperTrend and EMA-only baselines. |
+| E0015 | P1 | SuperTrend EMA confirmation | [Development complete](experiments/E0015-supertrend-ema.md). Filter rejected. The EMA-only ETH benchmark is an exploratory lead for a separately registered comparison. |
 | I0003 | P2 | Independent NautilusTrader reproduction adapter | Trade ledger reconciles within declared tolerance |
 | I0004 | Deferred | Dashboard and orchestration | Only after a Phase 2 survivor |
 | I0005 | Deferred | Paper/live execution | Separate explicit authorisation required |

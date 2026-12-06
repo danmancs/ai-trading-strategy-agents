@@ -48,3 +48,9 @@ The VIX calendar filter lost money and exceeded the drawdown limit in both stres
 **Date:** 2026-12-06
 
 One of eight asset-window results was positive at the registered stress cost. All exceeded the sampled drawdown limit. The 2025 and later holdout stays untouched. [Experiment report](experiments/E0014-etf-overnight.md).
+
+## Reject the E0015 SuperTrend EMA filter
+
+**Date:** 2026-12-06
+
+The filtered rule never beat both primary controls in the same asset-year at the stress cost. It also exceeded the drawdown limit in both SOL periods. Keep later windows reserved. [Experiment report](experiments/E0015-supertrend-ema.md).
