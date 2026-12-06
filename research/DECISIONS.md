@@ -36,3 +36,9 @@ GitHub confirmed that `danmancs/ai-trading-strategy-agents` is a fork of `roan-m
 **Date:** 2026-12-06
 
 The preregistered Coinbase screen failed its development gate for ETH-USD and SOL-USD in both windows. A separate queue and fill model is unwarranted for this rule. The 2025 data remain reserved. [Experiment report](experiments/E0011-flow-markouts.md).
+
+## Reject the fixed E0013 contango filter
+
+**Date:** 2026-12-06
+
+The VIX calendar filter lost money and exceeded the drawdown limit in both stress-cost development windows. The always-on benchmark lost money in the first window. Preserve the holdout. [Experiment report](experiments/E0013-vix-calendar-carry.md).

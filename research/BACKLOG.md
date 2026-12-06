@@ -16,7 +16,7 @@ Priority order is a decision, not a promise that every item will be performed.
 | E0009 | P2 | Prediction-market relative-value feasibility | Legal/access/data review and one no-money historical study |
 | E0011 | P2 | Market-making adverse-selection filter | [Development complete](experiments/E0011-flow-markouts.md). The Coinbase midpoint screen rejected the fixed imbalance rule. |
 | E0012 | P1 | Cross-asset ETF trend and rotation | [Development complete](experiments/E0012-cross-asset-etf.md). Neither rule advanced. Original commodity/T-bill variant awaits suitable OHLC. |
-| E0013 | P1 | Volatility futures calendar carry | Compare a fixed contango filter with an always-on spread and cash after costs, with roll, collateral and volume checks. |
+| E0013 | P1 | Volatility futures calendar carry | [Development complete](experiments/E0013-vix-calendar-carry.md). The fixed contango filter failed in both windows. |
 | I0003 | P2 | Independent NautilusTrader reproduction adapter | Trade ledger reconciles within declared tolerance |
 | I0004 | Deferred | Dashboard and orchestration | Only after a Phase 2 survivor |
 | I0005 | Deferred | Paper/live execution | Separate explicit authorisation required |
