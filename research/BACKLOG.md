@@ -12,7 +12,7 @@ Priority order is a decision, not a promise that every item will be performed.
 | E0005 | P0 | Fees, spread, funding, slippage and capacity sensitivity | Break-even cost/capital curves for every survivor |
 | E0006 | P1 | AI incremental-value ablation | AI vs conventional arms compared on untouched windows under equal budget |
 | E0007 | P1 | Second-venue replication | Frozen rule reproduced on Kraken/Coinbase or rejected |
-| E0008 | P1 | Spot-perpetual basis/funding family | Point-in-time derivative data and liquidation-aware simulation |
+| E0008 | P0 | Spot-perpetual basis/funding family | Registered two-year carry test. Validate funding-event alignment, mark-based cash flows, basis P&L, costs and collateral stress before any independent replication. |
 | E0009 | P2 | Prediction-market relative-value feasibility | Legal/access/data review and one no-money historical study |
 | E0011 | P2 | Market-making adverse-selection filter | [Source review](SOLST1NE-MARKET-MAKING.md). First test signed trade imbalance against forward midpoint markouts from public L2/trade data. Simulate fills only if that test warrants it. |
 | I0003 | P2 | Independent NautilusTrader reproduction adapter | Trade ledger reconciles within declared tolerance |

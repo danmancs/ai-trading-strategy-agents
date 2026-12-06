@@ -4,6 +4,8 @@
 
 Find a small number of repeatable, capacity-appropriate market inefficiencies. The product is validated net alpha, not an agent demo, a high backtest count, or an attractive dashboard.
 
+Keep testing distinct sources of return across markets until a candidate has credible evidence of consistent net revenue. Completion requires positive performance after realistic costs on an untouched holdout, independent replication, risk and capacity checks, and prospective no-order evidence. The daily E0010 evaluator observes fixed controls and is an intermediate milestone.
+
 ## Current status
 
 - Quant Research Lab lives in `danmancs/ai-trading-strategy-agents`, a GitHub fork of `roan-maverick/ai-trading-strategy-agents` based on upstream commit `545c176`.
