@@ -35,7 +35,7 @@ backtest:
   fee_bps: 5                  # per side
   slippage_bps: 5             # per side
   allow_short: true
-  oos_fraction: 0.3           # last 30% of history is never shown to the selection step
+  oos_fraction: 0.3           # late-sample fraction used during screening and selection
   wf_folds: 5
 
 gate:                         # a strategy must pass ALL of these to be called a winner
@@ -43,7 +43,7 @@ gate:                         # a strategy must pass ALL of these to be called a
   min_sharpe_is: 0.5
   min_sharpe_oos: 0.5
   max_drawdown: 0.35
-  min_wf_positive: 0.6        # share of walk-forward periods with positive Sharpe
+  min_wf_positive: 0.6        # share of return slices with positive Sharpe
   min_dsr: 0.90               # Deflated Sharpe Ratio (multiple-testing / luck filter)
   min_stress_sharpe: 0.25     # Sharpe with 2x fees + slippage
 

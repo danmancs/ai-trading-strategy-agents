@@ -133,9 +133,9 @@ A strategy is reported as a winner only if it passes every test:
 |---|---|---|
 | 1 | At least 20 trades | Results driven by a handful of lucky trades |
 | 2 | Sharpe ≥ 0.5 in-sample | Ideas with no edge |
-| 3 | Sharpe ≥ 0.5 out-of-sample (the last 30% of history, never used for selection) | Classic overfitting |
+| 3 | Sharpe ≥ 0.5 out-of-sample (late-sample screening metric used in ranking and evolution) | Classic overfitting |
 | 4 | Maximum drawdown ≤ 35% | Strategies no one could hold through |
-| 5 | Positive Sharpe in at least 60% of walk-forward periods | One good year carrying the whole backtest |
+| 5 | Positive Sharpe in at least 60% of return slices | One good year carrying the whole backtest |
 | 6 | Still profitable at 2x fees and slippage | Edges that exist only on paper |
 | 7 | Deflated Sharpe Ratio ≥ 0.90 (Bailey and López de Prado, 2014) | Selection luck from testing many ideas. Trials are correlation-clustered, so 30 re-tunes of one idea count as one idea. |
 

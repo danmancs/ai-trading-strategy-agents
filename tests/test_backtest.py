@@ -21,8 +21,8 @@ def bars():
 
 def test_always_long_equals_buy_and_hold(bars):
     r = run_backtest(bars, Strategy(entry_long="close > 0"), 0, 0)
-    # signal at close of bar 1 -> fill at open of bar 2
-    assert r.equity[-1] == pytest.approx(bars.close[-1] / bars.open[2], rel=1e-10)
+    # Signal at index 0 fills at the open of index 1.
+    assert r.equity[-1] == pytest.approx(bars.close[-1] / bars.open[1], rel=1e-10)
     assert r.n_trades == 1
 
 
@@ -41,8 +41,21 @@ def _toy(prices, opens=None, highs=None, lows=None):
     return Bars("TOY", "1d", np.arange(n) * 86_400_000, o, h, lo, c, np.ones(n))
 
 
+@pytest.mark.parametrize(("rule", "expected"), [("entry_long", 1.1), ("entry_short", 0.9)])
+def test_first_close_signal_fills_at_next_open(rule, expected):
+    b = _toy([80, 110], opens=[80, 100])
+    r = run_backtest(b, Strategy(**{rule: "close == 80"}), 5, 5)
+    assert r.equity == pytest.approx([1.0, 0.999 * expected])
+
+
+def test_single_bar_exposes_next_open_intent_without_filling():
+    r = run_backtest(_toy([100]), Strategy(entry_long="close == 100"), 5, 5)
+    assert r.next_position == 1
+    assert r.n_trades == 0
+
+
 def test_stop_loss_fills_at_stop_or_gap():
-    # enter at open of bar 2 (=100); bar 3 low touches 90 -> 5% stop fills at 95
+    # Enter at 100. The low at index 3 touches 90, so the 5% stop fills at 95.
     b = _toy([100, 100, 100, 97, 97], opens=[100, 100, 100, 99, 97], lows=[100, 100, 100, 90, 97])
     r = run_backtest(b, Strategy(entry_long="close > 0", exit_long="close < 0", stop_loss=0.05), 0, 0)
     assert r.equity[3] == pytest.approx(0.95)

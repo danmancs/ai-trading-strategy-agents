@@ -89,7 +89,7 @@ def _winners_table(rows: list[dict], title: str) -> Table:
     return t
 
 
-LEGEND = ("[dim]SR = Sharpe ratio | in = in-sample | out = out-of-sample (never seen during selection) | "
+LEGEND = ("[dim]SR = Sharpe ratio | in = in-sample | out = late sample (used in selection) | "
           "DSR = Deflated Sharpe | Var = correlated variants that also passed[/]")
 
 
@@ -279,7 +279,7 @@ def backtest(strategy_file: Path = typer.Argument(..., help="JSON file with one 
             t.add_row(k, *[fmt(v) for v in vals])
         console.print(t)
         verdict = "[bold green]PASSED[/]" if ev.passed else "[bold red]REJECTED[/]"
-        console.print(f"walk-forward Sharpes {ev.wf_sharpes} | 2x-cost Sharpe {ev.stress_sharpe:.2f} | "
+        console.print(f"return-slice Sharpes {ev.wf_sharpes} | 2x-cost Sharpe {ev.stress_sharpe:.2f} | "
                       f"deflated Sharpe {ev.dsr:.2f} | buy&hold Sharpe {ev.benchmark_sharpe:.2f} | signal now "
                       f"{_pos(ev.next_position)} -> {verdict}")
         for r in ev.reasons:

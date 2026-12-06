@@ -39,6 +39,11 @@ def simulate(open_, high, low, close, entry_l, exit_l, entry_s, exit_s, use_exit
     eq = 1.0
     pos = 0
     desired = 0
+    if n > 0:
+        if entry_l[0] and not entry_s[0]:
+            desired = 1
+        elif entry_s[0] and not entry_l[0]:
+            desired = -1
     entry_px = 0.0
     trade_start_eq = 1.0
     held = 0
