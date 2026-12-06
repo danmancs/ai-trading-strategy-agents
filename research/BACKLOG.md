@@ -14,6 +14,7 @@ Priority order is a decision, not a promise that every item will be performed.
 | E0007 | P1 | Second-venue replication | Frozen rule reproduced on Kraken/Coinbase or rejected |
 | E0008 | P1 | Spot-perpetual basis/funding family | Point-in-time derivative data and liquidation-aware simulation |
 | E0009 | P2 | Prediction-market relative-value feasibility | Legal/access/data review and one no-money historical study |
+| E0011 | P2 | Market-making adverse-selection filter | [Source review](SOLST1NE-MARKET-MAKING.md). First test signed trade imbalance against forward midpoint markouts from public L2/trade data. Simulate fills only if that test warrants it. |
 | I0003 | P2 | Independent NautilusTrader reproduction adapter | Trade ledger reconciles within declared tolerance |
 | I0004 | Deferred | Dashboard and orchestration | Only after a Phase 2 survivor |
 | I0005 | Deferred | Paper/live execution | Separate explicit authorisation required |

@@ -1,0 +1,11 @@
+# Hyperliquid market-making source check
+
+The 5 December 2026 UTC post claims a Claude-built Hyperliquid market maker grew $200 to $4,459.14 in 14.5 hours. Its example gives a SOL fill at $238.99 at 02:03 UTC. Hyperliquid's own SOL perpetual candle for 5 December UTC ran from $53.043 to $58.12. The post's quoted HYPE sizing price of $42.028 also lies outside the official $54.592–$62.38 range. The examples cannot be contemporaneous fills in the named perpetuals on that UTC date. The post offers no independently verifiable wallet/fill ledger, so the reported returns receive no evidentiary weight. [Original post](https://x.com/SolSt1ne/status/2129259560854491471) · [Readable mirror](https://www.teapaw.org/SolSt1ne/status/2129259560854491471) · [Hyperliquid candle API](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint#candle-snapshot)
+
+The mirror includes a public reply pointing out similar date and price mismatches. The exact wording and status of the formal Community Note were not independently available. The check above uses venue data and does not depend on the reply or note.
+
+## Research ideas
+
+- Quote skew to manage inventory is an established Avellaneda–Stoikov mechanism. It does not by itself establish alpha. [Original paper](https://doi.org/10.1080/14697680701381228)
+- The practical ablation is whether a signed aggressive-flow imbalance filter reduces adverse selection after inventory skew is already present. Compare symmetric quoting, skew alone, and skew plus the filter on the same quote opportunities. First measure future midpoint markouts without simulating fills. If that justifies deeper work, replay with queue-aware fills, cancellation delay, venue fee tier, funding, and forced inventory exit costs. Compare net P&L and inventory tails with the same exposure limits. The absolute imbalance magnitude alone cannot tell which side to withdraw.
+- Begin with bounded public trade and L2 recording on one or two contracts. Hyperliquid publishes an archive, but some downloads are requester-pays and snapshots alone do not recover our exact place in the queue. Defer any paid download. [WebSocket subscriptions](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/websocket/subscriptions) · [Historical data](https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data)
