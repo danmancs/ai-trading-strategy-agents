@@ -30,6 +30,15 @@ def test_unallocated_weight_stays_in_cash():
     assert result.cash[-1] == pytest.approx(1.10)
 
 
+def test_open_positions_are_carried_when_marking_a_live_snapshot():
+    result = portfolio.simulate(
+        np.array([[100.0]]), np.array([[110.0]]), {0: np.array([1.0])},
+        cost_bps=100, liquidate=False,
+    )
+    assert result.equity[-1] == pytest.approx(110 / 101)
+    assert result.traded_notional[0] == pytest.approx(1 / 1.01)
+
+
 @pytest.mark.parametrize("weights", [[0.8, 0.4], [-0.1, 0.2], [float("nan"), 0], [1]])
 def test_rejects_invalid_weights(weights):
     prices = np.ones((3, 2))

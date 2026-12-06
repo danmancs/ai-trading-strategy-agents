@@ -33,9 +33,9 @@ def _rebalance(
 
 
 def simulate(
-    open_: np.ndarray, close: np.ndarray, targets: Mapping[int, np.ndarray], *, cost_bps: float,
+    open_: np.ndarray, close: np.ndarray, targets: Mapping[int, np.ndarray], *, cost_bps: float, liquidate: bool = True,
 ) -> PortfolioResult:
-    """Start in cash, execute precomputed targets at the specified opens, and exit at the last close."""
+    """Start in cash and execute precomputed targets at the specified opens."""
     if open_.ndim != 2 or open_.shape != close.shape or not all(open_.shape):
         raise ValueError("Open and close need matching, nonempty day-by-asset matrices")
     if any(not np.all(np.isfinite(prices) & (prices > 0)) for prices in (open_, close)):
@@ -63,7 +63,7 @@ def simulate(
             )
             units = values / open_[day]
         close_value = units @ close[day]
-        if day == days - 1:
+        if liquidate and day == days - 1:
             traded[day] += close_value
             cash += close_value * (1 - cost)
             close_value = 0.0
