@@ -1,0 +1,907 @@
+{
+  "full_panel": {
+    "2022": {
+      "costs": {
+        "10": {
+          "cash": {
+            "max_drawdown": 0.0,
+            "net_return": 0.0,
+            "sharpe": 0.0,
+            "turnover": 0.0
+          },
+          "equal_weight": {
+            "max_drawdown": 0.7431391594426817,
+            "net_return": -0.6487682930329637,
+            "sharpe": -1.1736072127750832,
+            "turnover": 3.8933957518620597
+          },
+          "momentum_top2_30d": {
+            "max_drawdown": 0.664542933587237,
+            "net_return": -0.572099252305138,
+            "sharpe": -0.9632891947268882,
+            "turnover": 27.820066301205884
+          },
+          "reversal_bottom2_3d": {
+            "max_drawdown": 0.61426761280362,
+            "net_return": -0.4532865735722724,
+            "sharpe": -0.4529648359999873,
+            "turnover": 48.69963829020647
+          },
+          "trend_sma60": {
+            "max_drawdown": 0.4557659594416327,
+            "net_return": -0.3588996635664362,
+            "sharpe": -1.127735518854951,
+            "turnover": 6.644005085201316
+          }
+        },
+        "20": {
+          "cash": {
+            "max_drawdown": 0.0,
+            "net_return": 0.0,
+            "sharpe": 0.0,
+            "turnover": 0.0
+          },
+          "equal_weight": {
+            "max_drawdown": 0.7435962811256029,
+            "net_return": -0.6501349258933573,
+            "sharpe": -1.1794427752728902,
+            "turnover": 3.892414919626502
+          },
+          "momentum_top2_30d": {
+            "max_drawdown": 0.6724314814971081,
+            "net_return": -0.5838510890133735,
+            "sharpe": -1.008336925676396,
+            "turnover": 27.810050687302542
+          },
+          "reversal_bottom2_3d": {
+            "max_drawdown": 0.6311249450702322,
+            "net_return": -0.4792891306802789,
+            "sharpe": -0.5243404595695328,
+            "turnover": 48.65992810812821
+          },
+          "trend_sma60": {
+            "max_drawdown": 0.45841446128370167,
+            "net_return": -0.36314615051765264,
+            "sharpe": -1.1471117972610296,
+            "turnover": 6.64226276075504
+          }
+        }
+      },
+      "first_trade_index": 65,
+      "test_days": 300
+    },
+    "2024": {
+      "costs": {
+        "10": {
+          "cash": {
+            "max_drawdown": 0.0,
+            "net_return": 0.0,
+            "sharpe": 0.0,
+            "turnover": 0.0
+          },
+          "equal_weight": {
+            "max_drawdown": 0.3509183849700571,
+            "net_return": 0.681492119217493,
+            "sharpe": 1.309578382960729,
+            "turnover": 4.011122516185126
+          },
+          "momentum_top2_30d": {
+            "max_drawdown": 0.36149922194171413,
+            "net_return": 1.045204678990376,
+            "sharpe": 1.5400067994957114,
+            "turnover": 21.858314927830442
+          },
+          "reversal_bottom2_3d": {
+            "max_drawdown": 0.3544210539638144,
+            "net_return": 0.5124531558170644,
+            "sharpe": 1.0632618400321505,
+            "turnover": 52.66728020909464
+          },
+          "trend_sma60": {
+            "max_drawdown": 0.4041019691814084,
+            "net_return": 0.13805532953571342,
+            "sharpe": 0.569252557315617,
+            "turnover": 11.37005674358481
+          }
+        },
+        "20": {
+          "cash": {
+            "max_drawdown": 0.0,
+            "net_return": 0.0,
+            "sharpe": 0.0,
+            "turnover": 0.0
+          },
+          "equal_weight": {
+            "max_drawdown": 0.35152481432505644,
+            "net_return": 0.6747547094671797,
+            "sharpe": 1.3019966380786605,
+            "turnover": 4.009699096518711
+          },
+          "momentum_top2_30d": {
+            "max_drawdown": 0.367449845608101,
+            "net_return": 1.0009723440018088,
+            "sharpe": 1.504128395356035,
+            "turnover": 21.849247248236374
+          },
+          "reversal_bottom2_3d": {
+            "max_drawdown": 0.35926459377088005,
+            "net_return": 0.43482137364445195,
+            "sharpe": 0.9721495996176016,
+            "turnover": 52.6246331004466
+          },
+          "trend_sma60": {
+            "max_drawdown": 0.40802935305372545,
+            "net_return": 0.12518497745102142,
+            "sharpe": 0.5390326882777442,
+            "turnover": 11.367723078417505
+          }
+        }
+      },
+      "first_trade_index": 63,
+      "test_days": 303
+    }
+  },
+  "gate": {
+    "momentum_top2_30d": {
+      "advanced": false,
+      "annual_excess_20bps": {
+        "2022": 0.06628383687998385,
+        "2024": 0.32621763453462904
+      },
+      "pooled_excess_by_omission_20bps": {
+        "ADAUSDT": 0.09090630759958163,
+        "BTCUSDT": -0.03974800088125818,
+        "ETHUSDT": -0.0709507046888006,
+        "SOLUSDT": 0.02241502102134929,
+        "XRPUSDT": -0.03939569226029144
+      }
+    },
+    "reversal_bottom2_3d": {
+      "advanced": false,
+      "annual_excess_20bps": {
+        "2022": 0.1708457952130784,
+        "2024": -0.2399333358227278
+      },
+      "pooled_excess_by_omission_20bps": {
+        "ADAUSDT": 0.09521007937356152,
+        "BTCUSDT": 0.056081198328128856,
+        "ETHUSDT": 0.28999964562756253,
+        "SOLUSDT": 0.05256675648227205,
+        "XRPUSDT": -0.032296607129310706
+      }
+    },
+    "trend_sma60": {
+      "advanced": false,
+      "annual_excess_20bps": {
+        "2022": 0.28698877537570466,
+        "2024": -0.5495697320161583
+      },
+      "pooled_excess_by_omission_20bps": {
+        "ADAUSDT": 0.13647352271668844,
+        "BTCUSDT": 0.14050351326482735,
+        "ETHUSDT": 0.21551705309758518,
+        "SOLUSDT": 0.1457904779574818,
+        "XRPUSDT": 0.04847406310822028
+      }
+    }
+  },
+  "reduced_panels": {
+    "ADAUSDT": {
+      "2022": {
+        "costs": {
+          "10": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.7332175205249182,
+              "net_return": -0.6417980099658168,
+              "sharpe": -1.147257316599445,
+              "turnover": 3.9120771408156343
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.6748842944810723,
+              "net_return": -0.5764861776597308,
+              "sharpe": -1.0133433980103037,
+              "turnover": 21.730534592286627
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.6508869162548442,
+              "net_return": -0.5051885282116761,
+              "sharpe": -0.6696226342192029,
+              "turnover": 42.78251190542461
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.48418533778986284,
+              "net_return": -0.36607873548272674,
+              "sharpe": -0.9362353406041728,
+              "turnover": 6.873661158718921
+            }
+          },
+          "20": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.7337045162071945,
+              "net_return": -0.6431988116331646,
+              "sharpe": -1.153151699113789,
+              "turnover": 3.9111201345169677
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.6809094437723971,
+              "net_return": -0.5856019149558509,
+              "sharpe": -1.0483242724146447,
+              "turnover": 21.727132877301464
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.6641627299420557,
+              "net_return": -0.5259258805799991,
+              "sharpe": -0.7349354082364203,
+              "turnover": 42.751767110383426
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.4866718439301071,
+              "net_return": -0.3704223657254354,
+              "sharpe": -0.9536557356788863,
+              "turnover": 6.871706233352098
+            }
+          }
+        },
+        "first_trade_index": 65,
+        "test_days": 300
+      },
+      "2024": {
+        "costs": {
+          "10": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.28842607825540945,
+              "net_return": 0.7891625219509717,
+              "sharpe": 1.4605763432791605,
+              "turnover": 3.9409169618137905
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.34723194697226123,
+              "net_return": 0.7836690194047204,
+              "sharpe": 1.3814486612151196,
+              "turnover": 16.886640937413194
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.34545599623855927,
+              "net_return": 0.6082361821016231,
+              "sharpe": 1.187504314053437,
+              "turnover": 41.980157293372514
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.40106970178039647,
+              "net_return": 0.24038879224142384,
+              "sharpe": 0.803251138468092,
+              "turnover": 11.049868135005859
+            }
+          },
+          "20": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.2889557891620912,
+              "net_return": 0.782125414289002,
+              "sharpe": 1.4528761170510516,
+              "turnover": 3.9395979775165815
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.3513189395446987,
+              "net_return": 0.7537985803173,
+              "sharpe": 1.35112795039126,
+              "turnover": 16.880568705944373
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.3568754042319293,
+              "net_return": 0.5421102208765136,
+              "sharpe": 1.1124843228367969,
+              "turnover": 41.94625917994101
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.4049933257369456,
+              "net_return": 0.22675575863439823,
+              "sharpe": 0.7735468136445677,
+              "turnover": 11.04811733944295
+            }
+          }
+        },
+        "first_trade_index": 63,
+        "test_days": 303
+      }
+    },
+    "BTCUSDT": {
+      "2022": {
+        "costs": {
+          "10": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.7673937605100827,
+              "net_return": -0.6716055070828387,
+              "sharpe": -1.1208968300673294,
+              "turnover": 3.9337316829509934
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.7967751352224851,
+              "net_return": -0.7399960193064579,
+              "sharpe": -1.40589542533088,
+              "turnover": 27.815309909953847
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.6977396016457736,
+              "net_return": -0.575544377810303,
+              "sharpe": -0.7708940673698917,
+              "turnover": 43.1716221277783
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.4722301108118129,
+              "net_return": -0.37557868911166137,
+              "sharpe": -1.0752230627698316,
+              "turnover": 6.749097713847691
+            }
+          },
+          "20": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.7678139191071985,
+              "net_return": -0.6728964216459783,
+              "sharpe": -1.1263709636916417,
+              "turnover": 3.9326567815645683
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.8019476431945999,
+              "net_return": -0.7471366093024823,
+              "sharpe": -1.445055329155344,
+              "turnover": 27.805521843993063
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.7096164737094302,
+              "net_return": -0.5934830437613856,
+              "sharpe": -0.8322846870779911,
+              "turnover": 43.135738261023135
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.4748921910820133,
+              "net_return": -0.3797797163409855,
+              "sharpe": -1.093134560818951,
+              "turnover": 6.746942243417889
+            }
+          }
+        },
+        "first_trade_index": 65,
+        "test_days": 300
+      },
+      "2024": {
+        "costs": {
+          "10": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.37471841261905026,
+              "net_return": 0.7083529782676836,
+              "sharpe": 1.2915405469522827,
+              "turnover": 4.141299993183561
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.4125756260734583,
+              "net_return": 1.0893132599834243,
+              "sharpe": 1.5462733254471455,
+              "turnover": 22.115701048584828
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.3628592507347411,
+              "net_return": 0.5730600516940629,
+              "sharpe": 1.128256502017614,
+              "turnover": 42.94992796326208
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.4104259909331286,
+              "net_return": 0.13681185170831878,
+              "sharpe": 0.5591094544028234,
+              "turnover": 11.5146016188923
+            }
+          },
+          "20": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.37535582655539657,
+              "net_return": 0.7012815010610938,
+              "sharpe": 1.2842264670324488,
+              "turnover": 4.1398487062454805
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.41932258220511665,
+              "net_return": 1.0435827601531869,
+              "sharpe": 1.5114095855343186,
+              "turnover": 22.108597109177683
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.3648091935722161,
+              "net_return": 0.5068903171486612,
+              "sharpe": 1.054435456736018,
+              "turnover": 42.91930680376207
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.41408693579172096,
+              "net_return": 0.12379230156330934,
+              "sharpe": 0.5305651188375294,
+              "turnover": 11.511805920395092
+            }
+          }
+        },
+        "first_trade_index": 63,
+        "test_days": 303
+      }
+    },
+    "ETHUSDT": {
+      "2022": {
+        "costs": {
+          "10": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.7649613232636272,
+              "net_return": -0.6789603532239155,
+              "sharpe": -1.299673965236256,
+              "turnover": 3.948119584952903
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.8073683595311978,
+              "net_return": -0.7667249150551845,
+              "sharpe": -1.8040347523410973,
+              "turnover": 26.786496682956653
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.6670387229734158,
+              "net_return": -0.5282931970996401,
+              "sharpe": -0.7327951340642328,
+              "turnover": 41.866333693397294
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.42940618409506004,
+              "net_return": -0.35246087451019714,
+              "sharpe": -1.1593382767413305,
+              "turnover": 6.269625346263764
+            }
+          },
+          "20": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.7653890053667594,
+              "net_return": -0.6802269770338156,
+              "sharpe": -1.305573418142449,
+              "turnover": 3.9469867939102827
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.8120827623543807,
+              "net_return": -0.7728993764954069,
+              "sharpe": -1.8452927779491166,
+              "turnover": 26.77740823713159
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.6797232955313325,
+              "net_return": -0.5476425575907045,
+              "sharpe": -0.796678558941165,
+              "turnover": 41.831743372359796
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.4320133936796462,
+              "net_return": -0.35650950083819477,
+              "sharpe": -1.1783331971962665,
+              "turnover": 6.268213740426019
+            }
+          }
+        },
+        "first_trade_index": 65,
+        "test_days": 300
+      },
+      "2024": {
+        "costs": {
+          "10": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.34559929713672666,
+              "net_return": 0.8918722606782008,
+              "sharpe": 1.5052401220009035,
+              "turnover": 4.066899946449187
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.3098524016087687,
+              "net_return": 1.385611742440508,
+              "sharpe": 1.7802993900929052,
+              "turnover": 19.019216530670345
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.3689734152737304,
+              "net_return": 1.0672190121353373,
+              "sharpe": 1.5741697493242943,
+              "turnover": 46.613877932830675
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.4048449264069446,
+              "net_return": 0.28535276044954516,
+              "sharpe": 0.8639601115279185,
+              "turnover": 11.037386524925214
+            }
+          },
+          "20": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.3459970099570472,
+              "net_return": 0.8841884501658073,
+              "sharpe": 1.4978419008991504,
+              "turnover": 4.065502317376247
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.314217285546603,
+              "net_return": 1.3406449689819477,
+              "sharpe": 1.7498421187108841,
+              "turnover": 19.01422215114146
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.3709092097914136,
+              "net_return": 0.9730244238305301,
+              "sharpe": 1.4970423140094675,
+              "turnover": 46.58074251955864
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.4088516433135275,
+              "net_return": 0.2712381778917021,
+              "sharpe": 0.836644092796868,
+              "turnover": 11.035217348350917
+            }
+          }
+        },
+        "first_trade_index": 63,
+        "test_days": 303
+      }
+    },
+    "SOLUSDT": {
+      "2022": {
+        "costs": {
+          "10": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.6671894938512491,
+              "net_return": -0.5671415446012085,
+              "sharpe": -0.9931060007035538,
+              "turnover": 3.655174689208036
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.6281424474471955,
+              "net_return": -0.5256676913237541,
+              "sharpe": -0.8757238710855774,
+              "turnover": 22.821076682579694
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.5894612197162024,
+              "net_return": -0.500879405021411,
+              "sharpe": -0.759167427211946,
+              "turnover": 41.65239335300238
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.3786528422573091,
+              "net_return": -0.28204419720467044,
+              "sharpe": -0.9465488907702161,
+              "turnover": 6.706150750678624
+            }
+          },
+          "20": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.668033773928632,
+              "net_return": -0.5687239520539717,
+              "sharpe": -0.9990118420095431,
+              "turnover": 3.65403766579543
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.6350667747507628,
+              "net_return": -0.5363822965515943,
+              "sharpe": -0.9144131741646099,
+              "turnover": 22.814534370192007
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.6026612530822503,
+              "net_return": -0.5212559611924612,
+              "sharpe": -0.8272300432778747,
+              "turnover": 41.6210515452662
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.38173313315543933,
+              "net_return": -0.28684405024000637,
+              "sharpe": -0.9689460756640057,
+              "turnover": 6.704354110503362
+            }
+          }
+        },
+        "first_trade_index": 65,
+        "test_days": 300
+      },
+      "2024": {
+        "costs": {
+          "10": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.4025301598408103,
+              "net_return": 0.6761367742252171,
+              "sharpe": 1.306564518082951,
+              "turnover": 3.805522685521554
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.3872491233113414,
+              "net_return": 0.6351634410844735,
+              "sharpe": 1.195147301824791,
+              "turnover": 20.707530630782234
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.4667536179730424,
+              "net_return": 0.6847825172719972,
+              "sharpe": 1.2718687603519327,
+              "turnover": 42.90770485161582
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.38775232515950586,
+              "net_return": 0.22814387862515106,
+              "sharpe": 0.7616816211869766,
+              "turnover": 11.406479358865749
+            }
+          },
+          "20": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.40295119290063197,
+              "net_return": 0.6697669342409458,
+              "sharpe": 1.2993808708252583,
+              "turnover": 3.804197453189993
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.3953718965008053,
+              "net_return": 0.601633198837445,
+              "sharpe": 1.1593982101644924,
+              "turnover": 20.703051081401846
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.4785673416724784,
+              "net_return": 0.6140091118362665,
+              "sharpe": 1.1954055733227351,
+              "turnover": 42.87689815835965
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.39227659115336455,
+              "net_return": 0.21420982695200208,
+              "sharpe": 0.7323194900733677,
+              "turnover": 11.404195717480736
+            }
+          }
+        },
+        "first_trade_index": 63,
+        "test_days": 303
+      }
+    },
+    "XRPUSDT": {
+      "2022": {
+        "costs": {
+          "10": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.776770904836674,
+              "net_return": -0.6822871790762621,
+              "sharpe": -1.2633956579896233,
+              "turnover": 3.7395053457827894
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.7562476658707951,
+              "net_return": -0.6814729565596536,
+              "sharpe": -1.4694854713257497,
+              "turnover": 19.702720936899333
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.6750338951046697,
+              "net_return": -0.5291714320086534,
+              "sharpe": -0.6379423317323365,
+              "turnover": 47.61238753233758
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.5149191004228222,
+              "net_return": -0.4237228768969834,
+              "sharpe": -1.4476094103218828,
+              "turnover": 6.599623884622247
+            }
+          },
+          "20": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.7771392652869797,
+              "net_return": -0.683473519060185,
+              "sharpe": -1.2688432476078564,
+              "turnover": 3.7385465019221
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.7597896031467815,
+              "net_return": -0.6876948084772392,
+              "sharpe": -1.5023983550727658,
+              "turnover": 19.6982101419156
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.6885469518990939,
+              "net_return": -0.551074169336276,
+              "sharpe": -0.7061713389880364,
+              "turnover": 47.577686233142714
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.5172927777959639,
+              "net_return": -0.42751502601104274,
+              "sharpe": -1.4667685350017252,
+              "turnover": 6.598126842140372
+            }
+          }
+        },
+        "first_trade_index": 65,
+        "test_days": 300
+      },
+      "2024": {
+        "costs": {
+          "10": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.3803070057825998,
+              "net_return": 0.33547068493026133,
+              "sharpe": 0.8637644159041761,
+              "turnover": 3.774934995277848
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.4222637034035529,
+              "net_return": 0.24437662826351048,
+              "sharpe": 0.7261511214673533,
+              "turnover": 17.91053035256691
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.44854999009046825,
+              "net_return": -0.09435295268376265,
+              "sharpe": 0.167946703105938,
+              "turnover": 44.61147660222301
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.45187837006203,
+              "net_return": -0.17008408972113442,
+              "sharpe": -0.29260423475355696,
+              "turnover": 11.690423321040967
+            }
+          },
+          "20": {
+            "cash": {
+              "max_drawdown": 0.0,
+              "net_return": 0.0,
+              "sharpe": 0.0,
+              "turnover": 0.0
+            },
+            "equal_weight": {
+              "max_drawdown": 0.3809037401148072,
+              "net_return": 0.33042852389447996,
+              "sharpe": 0.8566443070563269,
+              "turnover": 3.773651932766107
+            },
+            "momentum_top2_30d": {
+              "max_drawdown": 0.42771605902180865,
+              "net_return": 0.22226647814838207,
+              "sharpe": 0.6932439237073774,
+              "turnover": 17.906491993418342
+            },
+            "reversal_bottom2_3d": {
+              "max_drawdown": 0.45914209474348633,
+              "net_return": -0.13388977616613562,
+              "sharpe": 0.08897251259227228,
+              "turnover": 44.576209224348915
+            },
+            "trend_sma60": {
+              "max_drawdown": 0.45578793597859113,
+              "net_return": -0.1797340659502611,
+              "sharpe": -0.3248757182346016,
+              "turnover": 11.687916708214651
+            }
+          }
+        },
+        "first_trade_index": 63,
+        "test_days": 303
+      }
+    }
+  },
+  "symbols": [
+    "ADAUSDT",
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "XRPUSDT"
+  ]
+}
