@@ -2,7 +2,7 @@ name: Prospective strategy evaluation
 
 on:
   push:
-    branches: [main, infra/I0006-prospective-evaluation]
+    branches: [main, infra/I0006-prospective-evaluation, infra/I0007-results-feed]
     paths:
       - .github/workflows/prospective-evaluation.yml
       - research/experiments/E0010-prospective.py
@@ -47,3 +47,29 @@ jobs:
           path: result.json
           if-no-files-found: error
           retention-days: 30
+  update-results-feed:
+    if: github.ref == 'refs/heads/main'
+    needs: evaluate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: evaluation-${{ github.run_id }}
+      - name: Publish validated simulation snapshot to the data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          route="repos/$GITHUB_REPOSITORY"
+          prior=$(gh api "$route/git/trees/evaluation-data" --jq '.tree[] | select(.path == "latest.json") | .sha')
+          jq -ce --arg run "$GITHUB_RUN_ID" --arg revision "$GITHUB_SHA" \
+            --arg now "$(date -u +%FT%TZ)" \
+            'select(.mode == "prospective") + {run_id: $run, source_commit: $revision, published_at: $now}' \
+            result.json > latest.json
+          jq -n --arg prior "$prior" --arg run "$GITHUB_RUN_ID" --rawfile snapshot latest.json \
+            '{message: ("Publish evaluation " + $run), branch: "evaluation-data", content: ($snapshot | @base64)}
+             + (if $prior == "" then {} else {sha: $prior} end)' \
+            | gh api --method PUT "$route/contents/latest.json" --input - --jq '.commit.sha'
