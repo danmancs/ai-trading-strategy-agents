@@ -8,6 +8,11 @@ state/
 reports/
 atsa.yaml
 winners.json
+# market data (commit manifests and tiny fixtures only)
+data/raw/
+data/canonical/
+data/cache/
+*.parquet
 # python
 __pycache__/
 *.py[cod]

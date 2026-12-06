@@ -1,3 +1,5 @@
+> **Quant Research Lab** is evaluating this upstream project as a research prototype. No strategy has demonstrated commercial viability. Start with the [initial assessment](docs/quant-research-lab/INITIAL_ASSESSMENT.md), [methodology](docs/quant-research-lab/METHODOLOGY.md), and [experiment register](research/EXPERIMENTS.md). The upstream README is preserved below for provenance.
+
 <div align="center">
 
 # AI Trading Strategy Agents
