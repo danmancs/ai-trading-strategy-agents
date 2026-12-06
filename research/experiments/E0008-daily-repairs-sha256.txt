@@ -1,0 +1,9 @@
+2b9c9ce8abc143df5e7c7fa393b92a20b18fbd4f3930e108eac29639a6946592  futures/um/daily/klines/SOLUSDT/8h/SOLUSDT-8h-2022-02-26.zip
+38d92f3cbdb545b0bb57cef092435195a0ae7ac62e2c4e8d7aebd812ab9f9552  futures/um/daily/klines/SOLUSDT/8h/SOLUSDT-8h-2022-02-27.zip
+421d79b299b0fef76d9dcc99a6713da72c4196b32cdf5c53923b8cf7ec926a77  futures/um/daily/klines/SOLUSDT/8h/SOLUSDT-8h-2022-02-28.zip
+f3d680d742898b911a3c2b8d420ba0fede979d89d8e02f3ca500068e932072ba  futures/um/daily/klines/SOLUSDT/8h/SOLUSDT-8h-2022-04-01.zip
+1e31c5adf34b20e4cd3db4c84a6ab17d9cada3177f18fc74e84445b259bab00e  futures/um/daily/klines/SOLUSDT/8h/SOLUSDT-8h-2022-04-02.zip
+584162b049132f77de5e27af98e48c36d5df159cea10bba8aac4925d5a715d52  futures/um/daily/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2022-07-31.zip
+e7126ba8c0cf0be7fac7072aeb7bfdade421d69ebb92ab966aa69b61be1350c8  futures/um/daily/markPriceKlines/BTCUSDT/1h/BTCUSDT-1h-2022-10-02.zip
+94d0e57c728f658c7f14d3cae57184037b6229faa76325c9ae38c79cba25c3de  futures/um/daily/markPriceKlines/ETHUSDT/1h/ETHUSDT-1h-2022-10-02.zip
+7c18155374c6845aa3ee27ed014faebfba090f2d6b66464e61d4e4fc9f8682d3  futures/um/daily/markPriceKlines/SOLUSDT/1h/SOLUSDT-1h-2022-10-02.zip
