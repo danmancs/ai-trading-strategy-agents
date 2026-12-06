@@ -19,6 +19,7 @@ Priority order is a decision, not a promise that every item will be performed.
 | E0013 | P1 | Volatility futures calendar carry | [Development complete](experiments/E0013-vix-calendar-carry.md). The fixed contango filter failed in both windows. |
 | E0014 | P1 | ETF overnight versus daytime returns | [Development complete](experiments/E0014-etf-overnight.md). Reject the fixed daily schedule after stress costs and drawdown checks. |
 | E0015 | P1 | SuperTrend EMA confirmation | [Development complete](experiments/E0015-supertrend-ema.md). Filter rejected. The EMA-only ETH benchmark is an exploratory lead for a separately registered comparison. |
+| E0016 | P1 | EMA-only ETH historical validation | Test the frozen lead in two previously unscored windows before any independent-venue work. |
 | I0003 | P2 | Independent NautilusTrader reproduction adapter | Trade ledger reconciles within declared tolerance |
 | I0004 | Deferred | Dashboard and orchestration | Only after a Phase 2 survivor |
 | I0005 | Deferred | Paper/live execution | Separate explicit authorisation required |
