@@ -7,7 +7,7 @@ Priority order is a decision, not a promise that every item will be performed.
 | I0001 | P0 | Repair research validity: immutable trial ledger, nested rolling selection, sealed holdout, purging/embargo | Tests prove selection code cannot read holdout; terminology corrected |
 | I0002 | P0 | Dataset manifest/checksum tooling and data-quality report | Re-fetch reproduces hashes or records upstream revision |
 | E0002 | P0 | Reproduce upstream fixed-seed results on pinned Binance data | Same code/data/config gives identical ledgers and metrics |
-| E0003 | P0 | Quantify current OOS contamination versus nested validation | Registered comparison with confidence intervals and decay estimate |
+| E0003 | P0 | Compare hindsight and rolling selection | [Development replay complete](experiments/E0003-rolling-validation.md). Matched legacy-swarm comparison remains open. |
 | E0004 | P0 | Conventional crypto baseline family | Trial-budgeted momentum/reversal/carry baselines completed |
 | E0005 | P0 | Fees, spread, funding, slippage and capacity sensitivity | Break-even cost/capital curves for every survivor |
 | E0006 | P1 | AI incremental-value ablation | AI vs conventional arms compared on untouched windows under equal budget |
