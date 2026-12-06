@@ -39,7 +39,8 @@ jobs:
         if: github.ref == 'refs/heads/main'
         run: python research/experiments/E0010-prospective.py result.json
       - name: Publish run summary
-        run: jq -r '"Mode: \(.mode) · \(.status) · \(.observation_days) scored days through \(.data_through_utc) UTC"' result.json >> "$GITHUB_STEP_SUMMARY"
+        run: |
+          jq -r '"Mode: \(.mode) · \(.status) · \(.observation_days) scored days through \(.data_through_utc) UTC"' result.json >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: evaluation-${{ github.run_id }}
