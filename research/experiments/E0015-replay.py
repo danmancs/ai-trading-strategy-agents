@@ -52,15 +52,16 @@ def archive(cache, symbol, month, kind, manifest, cadence="monthly"):
     return rows
 
 
-def load_prices(cache, symbol, months, kind, grid, manifest):
+def load_prices(cache, symbol, months, kind, grid, manifest, repairs=None):
     rows = [row for month in months for row in archive(cache, symbol, month, kind, manifest)]
     monthly_stamps = np.array([int(row[0]) for row in rows])
     if np.any(np.diff(monthly_stamps) <= 0):
         raise ValueError(f"Unordered or duplicated {symbol} {kind} monthly bars")
-    if months[0] == "2021-12":
-        repairs = [row for day in REPAIRS.get((symbol, kind), ())
-                   for row in archive(cache, symbol, day, kind, manifest, cadence="daily")]
-        rows = sorted(rows + repairs, key=lambda row: int(row[0]))
+    if repairs is None:
+        repairs = REPAIRS.get((symbol, kind), ()) if months[0] == "2021-12" else ()
+    if repairs:
+        daily_rows = [row for day in repairs for row in archive(cache, symbol, day, kind, manifest, cadence="daily")]
+        rows = sorted(rows + daily_rows, key=lambda row: int(row[0]))
     stamps = np.array([int(row[0]) for row in rows], dtype=np.int64)
     closes = np.array([int(row[6]) for row in rows], dtype=np.int64)
     if not np.array_equal(stamps, grid) or not np.array_equal(closes, grid + STEP - 1):

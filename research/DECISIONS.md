@@ -54,3 +54,9 @@ One of eight asset-window results was positive at the registered stress cost. Al
 **Date:** 2026-12-06
 
 The filtered rule never beat both primary controls in the same asset-year at the stress cost. It also exceeded the drawdown limit in both SOL periods. Keep later windows reserved. [Experiment report](experiments/E0015-supertrend-ema.md).
+
+## Reject the frozen E0016 EMA-only ETH lead
+
+**Date:** 2026-12-06
+
+The selected benchmark from E0015 did not beat the matched long in either newly reserved period and exceeded the drawdown limit in both at the stress cost. The result does not justify independent-venue testing or using the remaining holdout. [Experiment report](experiments/E0016-ema-eth-validation.md).

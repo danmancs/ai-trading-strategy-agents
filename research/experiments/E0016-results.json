@@ -1,0 +1,459 @@
+{
+  "advanced": false,
+  "results": {
+    "2021": {
+      "funding_events": 819,
+      "gate": {
+        "beats_matched_long": false,
+        "collateral_limit": true,
+        "drawdown_under_20pct": false,
+        "positive_net": true,
+        "two_positive_quarters": true,
+        "volume_limit": true
+      },
+      "metrics": {
+        "20": {
+          "cash": {
+            "annualized_sharpe": 0.0,
+            "entries": 0,
+            "fill_cost_usd": 0.0,
+            "funding_usd": 0.0,
+            "max_drawdown": 0.0,
+            "max_prior_quote_volume_fraction": 0.0,
+            "minimum_intrabar_equity_usd": 10000.0,
+            "net_return": 0.0,
+            "quarter_return": {
+              "1": 0.0,
+              "2": 0.0,
+              "3": 0.0
+            }
+          },
+          "ema_only": {
+            "annualized_sharpe": 0.5577112891324648,
+            "entries": 108,
+            "fill_cost_usd": 1378.9510101898861,
+            "funding_usd": -1168.7511966495874,
+            "max_drawdown": 0.22594955515966098,
+            "max_prior_quote_volume_fraction": 3.887332819342162e-05,
+            "minimum_intrabar_equity_usd": 9497.582208965396,
+            "net_return": 0.10874647591631192,
+            "quarter_return": {
+              "1": 0.1049490712474841,
+              "2": -0.09295903262320604,
+              "3": 0.10627497521922291
+            }
+          },
+          "long": {
+            "annualized_sharpe": 1.2820559124343336,
+            "entries": 1,
+            "fill_cost_usd": 30.412897799723268,
+            "funding_usd": -2668.7579439763476,
+            "max_drawdown": 0.47797171558207263,
+            "max_prior_quote_volume_fraction": 3.887332819342162e-05,
+            "minimum_intrabar_equity_usd": 9902.125954140325,
+            "net_return": 0.6507278058085546,
+            "quarter_return": {
+              "1": 0.3495127569990575,
+              "2": 0.04186728480242419,
+              "3": 0.17404859020555308
+            }
+          }
+        },
+        "8": {
+          "cash": {
+            "annualized_sharpe": 0.0,
+            "entries": 0,
+            "fill_cost_usd": 0.0,
+            "funding_usd": 0.0,
+            "max_drawdown": 0.0,
+            "max_prior_quote_volume_fraction": 0.0,
+            "minimum_intrabar_equity_usd": 10000.0,
+            "net_return": 0.0,
+            "quarter_return": {
+              "1": 0.0,
+              "2": 0.0,
+              "3": 0.0
+            }
+          },
+          "ema_only": {
+            "annualized_sharpe": 0.8405957699004888,
+            "entries": 108,
+            "fill_cost_usd": 573.3932743072374,
+            "funding_usd": -1186.1797573775887,
+            "max_drawdown": 0.20003870465683726,
+            "max_prior_quote_volume_fraction": 3.887332819342162e-05,
+            "minimum_intrabar_equity_usd": 9825.686675677156,
+            "net_return": 0.19902390754198596,
+            "quarter_return": {
+              "1": 0.12817239817460702,
+              "2": -0.05954332500053694,
+              "3": 0.13009142437799914
+            }
+          },
+          "long": {
+            "annualized_sharpe": 1.2842077950786501,
+            "entries": 1,
+            "fill_cost_usd": 12.165159119889308,
+            "funding_usd": -2668.7579439763476,
+            "max_drawdown": 0.4778956126896259,
+            "max_prior_quote_volume_fraction": 3.887332819342162e-05,
+            "minimum_intrabar_equity_usd": 9905.725954140325,
+            "net_return": 0.6525525796765381,
+            "quarter_return": {
+              "1": 0.3498727569990576,
+              "2": 0.04185611914073428,
+              "3": 0.17504556340124844
+            }
+          }
+        }
+      },
+      "test_bars": 3276
+    },
+    "2023": {
+      "funding_events": 819,
+      "gate": {
+        "beats_matched_long": false,
+        "collateral_limit": true,
+        "drawdown_under_20pct": false,
+        "positive_net": false,
+        "two_positive_quarters": false,
+        "volume_limit": true
+      },
+      "metrics": {
+        "20": {
+          "cash": {
+            "annualized_sharpe": 0.0,
+            "entries": 0,
+            "fill_cost_usd": 0.0,
+            "funding_usd": 0.0,
+            "max_drawdown": 0.0,
+            "max_prior_quote_volume_fraction": 0.0,
+            "minimum_intrabar_equity_usd": 10000.0,
+            "net_return": 0.0,
+            "quarter_return": {
+              "1": 0.0,
+              "2": 0.0,
+              "3": 0.0
+            }
+          },
+          "ema_only": {
+            "annualized_sharpe": -1.0103648911084113,
+            "entries": 108,
+            "fill_cost_usd": 1254.3704547658335,
+            "funding_usd": -65.78165764413951,
+            "max_drawdown": 0.20182299255782177,
+            "max_prior_quote_volume_fraction": 3.697848512164562e-05,
+            "minimum_intrabar_equity_usd": 8814.839763965076,
+            "net_return": -0.10906314249926197,
+            "quarter_return": {
+              "1": 0.05189524581663307,
+              "2": -0.07957909574882704,
+              "3": -0.07978785692413726
+            }
+          },
+          "long": {
+            "annualized_sharpe": 0.7883237767550023,
+            "entries": 1,
+            "fill_cost_usd": 14.378128918986707,
+            "funding_usd": -204.59782673040698,
+            "max_drawdown": 0.12894824160271112,
+            "max_prior_quote_volume_fraction": 3.0158930303342867e-05,
+            "minimum_intrabar_equity_usd": 9981.882507900678,
+            "net_return": 0.09700885038439555,
+            "quarter_return": {
+              "1": 0.14730473184243054,
+              "2": 0.018885256826864927,
+              "3": -0.06156095577039755
+            }
+          }
+        },
+        "8": {
+          "cash": {
+            "annualized_sharpe": 0.0,
+            "entries": 0,
+            "fill_cost_usd": 0.0,
+            "funding_usd": 0.0,
+            "max_drawdown": 0.0,
+            "max_prior_quote_volume_fraction": 0.0,
+            "minimum_intrabar_equity_usd": 10000.0,
+            "net_return": 0.0,
+            "quarter_return": {
+              "1": 0.0,
+              "2": 0.0,
+              "3": 0.0
+            }
+          },
+          "ema_only": {
+            "annualized_sharpe": -0.2815239424812455,
+            "entries": 108,
+            "fill_cost_usd": 520.9468329300969,
+            "funding_usd": -65.96489955495903,
+            "max_drawdown": 0.15240315470215915,
+            "max_prior_quote_volume_fraction": 3.906662459723336e-05,
+            "minimum_intrabar_equity_usd": 9525.968510940253,
+            "net_return": -0.036835937275665476,
+            "quarter_return": {
+              "1": 0.06995492911962242,
+              "2": -0.058053079062314605,
+              "3": -0.04432911475002088
+            }
+          },
+          "long": {
+            "annualized_sharpe": 0.7944848152960499,
+            "entries": 1,
+            "fill_cost_usd": 5.751251567594683,
+            "funding_usd": -204.59782673040698,
+            "max_drawdown": 0.12891029687656053,
+            "max_prior_quote_volume_fraction": 3.0158930303342867e-05,
+            "minimum_intrabar_equity_usd": 9985.482507900679,
+            "net_return": 0.09787153811953475,
+            "quarter_return": {
+              "1": 0.14766473184243067,
+              "2": 0.01887933289083299,
+              "3": -0.0611121099894637
+            }
+          }
+        }
+      },
+      "test_bars": 3276
+    }
+  },
+  "source_archives": {
+    "daily-markPriceKlines-ETHUSDT-2h-2023-02-24.zip": {
+      "sha256": "08dc0cd01f851fbb96bce147eba66823e6e0d1d6cdfd0b10774a03b75fd2e4e6",
+      "url": "https://data.binance.vision/data/futures/um/daily/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2023-02-24.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2021-01.zip": {
+      "sha256": "4c18c1df8904dea9770aeba5326d26b3fa9a3ffac4891f5f7125d4be2da847c0",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2021-01.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2021-02.zip": {
+      "sha256": "15e9a939f253a11fc1af2858bb3844f3d39019ccf7efa66a9456f0f60afba3dd",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2021-02.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2021-03.zip": {
+      "sha256": "2bcaadc8206cb8d76a26f0f3cbf97020b747545b0e75c3dd8a3b195b435478a5",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2021-03.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2021-04.zip": {
+      "sha256": "2fee34e8b9b6e828d01bab0df1c67104f7a98f3c063668c8db627b802ffa5a95",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2021-04.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2021-05.zip": {
+      "sha256": "21809ef6691a1441bd55ba4af4494a038d1a399ae0ae432e80cb41b47d71f3bd",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2021-05.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2021-06.zip": {
+      "sha256": "8e58ccf8f52c69c55754492daafadab92d4ca8c8bd027f4532582d06e9f36063",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2021-06.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2021-07.zip": {
+      "sha256": "f8f538bedf642052e428cd25f3134784de6e62a136e76f6a07ea6e79dfc9c39d",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2021-07.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2021-08.zip": {
+      "sha256": "0120b284bde23d077e1e26e5e4b56fd3e2d1d82a3a7fe0e9de26825b9fc9c0db",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2021-08.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2021-09.zip": {
+      "sha256": "4b4a94cdafbb8fea7762c266aa79b183700b7c9dcf7e981f7fdbe9372f2eec66",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2021-09.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2023-01.zip": {
+      "sha256": "5647d5978092d220eb14e11c7854d86815d0eb6204197e37b4808cc599e986f3",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-01.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2023-02.zip": {
+      "sha256": "7da37820c15fb08600ae668551d0b724326b8f71d761582990721059280a221b",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-02.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2023-03.zip": {
+      "sha256": "5110b60cbbc5f26048ce02575c26444ea2ed497baed9a5609e118359e1ca3b51",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-03.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2023-04.zip": {
+      "sha256": "fa3a3cf7c3b8285687ae8c8014eed8bc58ad3ceb33ccb62ff4298048213c0e6c",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-04.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2023-05.zip": {
+      "sha256": "bf890ea68d979942ed296b058390eb98b0b495547fee2117d3b76d5e7f629b24",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-05.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2023-06.zip": {
+      "sha256": "b3ddac1309f9a684f4e811776a6c09fb2239bb8d1ae0ff4bd342a1c32a5e171f",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-06.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2023-07.zip": {
+      "sha256": "82577976d8acd886fda84179ee38c9e7ef445732c3b6a062d6ffd2a9e3cc30bf",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-07.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2023-08.zip": {
+      "sha256": "cf749429c366cef3302a804b3e702937e5f1a77aeddc5b628dca7da547a8935a",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-08.zip"
+    },
+    "fundingRate-ETHUSDT-fundingRate-2023-09.zip": {
+      "sha256": "41ac7eb67a46d14d97daec4c37e8229df5ac6b165639ad4b2c54bc7374930341",
+      "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2023-09.zip"
+    },
+    "klines-ETHUSDT-2h-2020-12.zip": {
+      "sha256": "ad558ac03e62c201206b677c23e117d728be5c62e1770b7b9c5b2e630a4b5c7d",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2020-12.zip"
+    },
+    "klines-ETHUSDT-2h-2021-01.zip": {
+      "sha256": "55076ba5b979033323bdf20e61cbffe591a103bdcf87f91303be3a121b926984",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2021-01.zip"
+    },
+    "klines-ETHUSDT-2h-2021-02.zip": {
+      "sha256": "a8c8e5b6fdbb2bda1edeb58a0bd5537fc37064b89e2765317cefaa62301fa5e5",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2021-02.zip"
+    },
+    "klines-ETHUSDT-2h-2021-03.zip": {
+      "sha256": "d17f331d6ee5ecd2dc5cd7536dde8b49b23d428205fd5b8b1bfc243f1c2f2a27",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2021-03.zip"
+    },
+    "klines-ETHUSDT-2h-2021-04.zip": {
+      "sha256": "3ac1dba45c515cf7f6e7a27cbf455b836e02d82988827a37574c47a8629bc590",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2021-04.zip"
+    },
+    "klines-ETHUSDT-2h-2021-05.zip": {
+      "sha256": "d733ad7f2adaf78c18481258eb3a124f0929762ca2a434f6547e1307979b8211",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2021-05.zip"
+    },
+    "klines-ETHUSDT-2h-2021-06.zip": {
+      "sha256": "23bc64ae36e9cfc76995b366aab601b30e4c062dc0072473f3a57eff5b3bcabc",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2021-06.zip"
+    },
+    "klines-ETHUSDT-2h-2021-07.zip": {
+      "sha256": "2bc68b0e6af0ef7f73efd7f347526026be15540794f58854b88a64d7d404d224",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2021-07.zip"
+    },
+    "klines-ETHUSDT-2h-2021-08.zip": {
+      "sha256": "5b0b4bc9967c93a7767b6ed8b1e10d668834c1a1414afb3b6b4e3155240febe8",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2021-08.zip"
+    },
+    "klines-ETHUSDT-2h-2021-09.zip": {
+      "sha256": "68f3d08da1a3e4ab1c6aacdecd7aa9ecea825d7f8702db2ce1e3644749594804",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2021-09.zip"
+    },
+    "klines-ETHUSDT-2h-2022-12.zip": {
+      "sha256": "c428b745304560690f0246fe086404aa26511a8e1e2fbfb916688127713fae08",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2022-12.zip"
+    },
+    "klines-ETHUSDT-2h-2023-01.zip": {
+      "sha256": "93b3b2a0863ef6bc788bbf133d6776bec43e625a308c882f39f9730e87b25be5",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2023-01.zip"
+    },
+    "klines-ETHUSDT-2h-2023-02.zip": {
+      "sha256": "13111a3a7dc1b4da65489225a95d7c72e837078c1acc3d5679b6cd61edb0019c",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2023-02.zip"
+    },
+    "klines-ETHUSDT-2h-2023-03.zip": {
+      "sha256": "e20892cd12dba205127153438e559fdd14cf6a37f628ab1560db4981c8e29eef",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2023-03.zip"
+    },
+    "klines-ETHUSDT-2h-2023-04.zip": {
+      "sha256": "24c6859d79bd1502a35b87b02a67fa27a029ebc382dd829e71afb1b258c66529",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2023-04.zip"
+    },
+    "klines-ETHUSDT-2h-2023-05.zip": {
+      "sha256": "031f8d21ac39c5c15078ca75f414e5986843cd67f963efac2131aa18b4fcaeee",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2023-05.zip"
+    },
+    "klines-ETHUSDT-2h-2023-06.zip": {
+      "sha256": "59f441363468873e4e298fff12e0b0ea97cc1c3f65134a099f10e3682b56ed9f",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2023-06.zip"
+    },
+    "klines-ETHUSDT-2h-2023-07.zip": {
+      "sha256": "234be9b730b765c3f9a6c67f89049d191dd0c4753f299b09782ecd3ea02244f5",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2023-07.zip"
+    },
+    "klines-ETHUSDT-2h-2023-08.zip": {
+      "sha256": "9767a4da19ae8f3d853a4bd9ff742193e079627a279655212dbec33b3ba80900",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2023-08.zip"
+    },
+    "klines-ETHUSDT-2h-2023-09.zip": {
+      "sha256": "1e53bb6eafca5b71486f0ca8353adf0615c993cc1c04cd42538e9fd8f2ec1325",
+      "url": "https://data.binance.vision/data/futures/um/monthly/klines/ETHUSDT/2h/ETHUSDT-2h-2023-09.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2020-12.zip": {
+      "sha256": "7dada19ca5575d40c78e0a11df80a6a77cb44996e0acf35cb3e9787a5c5f71a0",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2020-12.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2021-01.zip": {
+      "sha256": "4e5c28fd86467cc5983f170363ac695df5db1bfc31bd33a452452823a24658f6",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2021-01.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2021-02.zip": {
+      "sha256": "4ad2ec1ef8b2ff61ccd8593c724cb9213e08e68b366973419e4c7dd83f115d43",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2021-02.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2021-03.zip": {
+      "sha256": "619864d1c751db71fd245376e60f75a05fe0a039a846a423a745e9901c1dbc6c",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2021-03.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2021-04.zip": {
+      "sha256": "a840acb3a60b16a54eb78047f02426812b5e875f8ae2ca29adf62d737dd42db3",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2021-04.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2021-05.zip": {
+      "sha256": "e9d48bba5b031b6ac87309235a9e76bf98fe331f2fad83b9f0e482ab207014da",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2021-05.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2021-06.zip": {
+      "sha256": "ff32a30583278f1a72830f898497b6252826ff4d25c3bbd757585ae214962d56",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2021-06.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2021-07.zip": {
+      "sha256": "f809d6567bc24c44ab7ce404e50b0627f459265242a60bddd2b6b7915f95de94",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2021-07.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2021-08.zip": {
+      "sha256": "889beb7e420ed9ea5b7ab5c4e53219329a852fef382f44836a35787a10c5509d",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2021-08.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2021-09.zip": {
+      "sha256": "e34220312211838f563ed03dfe9e51250354a3da9505fddee6ba4f7f7d3065d8",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2021-09.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2022-12.zip": {
+      "sha256": "64d41ca988890ff8f003f520f49159e0ad48f9836defc8bdab3b5200d0e5f2a6",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2022-12.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2023-01.zip": {
+      "sha256": "ddaf6118d48e1978c63ca02f3d884cd48fde3c27308646418cb9a735e5e17769",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2023-01.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2023-02.zip": {
+      "sha256": "7086eb03f8a02336600d27d6e0218f8b88d8f548f7efa2a2836adedc89e18f77",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2023-02.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2023-03.zip": {
+      "sha256": "cc7727f521b0ca9e9c5c9c124c214ac2f2afc3d3c743504a76b0a89867f36c79",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2023-03.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2023-04.zip": {
+      "sha256": "949e8b7deff050b7208f0778b4a63cd7bef850dfa07bbaa6657cef2b1ca882ea",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2023-04.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2023-05.zip": {
+      "sha256": "3423ee7cea3e502ec41d63fbd678001cd179ae705dbe503f8f2f7b5b0b74542c",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2023-05.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2023-06.zip": {
+      "sha256": "a92ed240d1ff38a5a5e55dda115c9254cb67a4c9b2228c095e7e2a461817bb87",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2023-06.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2023-07.zip": {
+      "sha256": "76fd7e7733305ba15c1a62c890bfe80efd6a625c43fdf5ecbe3cbdbb1d57371f",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2023-07.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2023-08.zip": {
+      "sha256": "5b9434268460ab4077412270cdaa9f59d4d85e6a659b857241f13f51897049e1",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2023-08.zip"
+    },
+    "markPriceKlines-ETHUSDT-2h-2023-09.zip": {
+      "sha256": "1246658638538209f4c4c2624ccfd534244297691f85cadcd40fc3073daad878",
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/2h/ETHUSDT-2h-2023-09.zip"
+    }
+  }
+}
