@@ -42,3 +42,9 @@ The preregistered Coinbase screen failed its development gate for ETH-USD and SO
 **Date:** 2026-12-06
 
 The VIX calendar filter lost money and exceeded the drawdown limit in both stress-cost development windows. The always-on benchmark lost money in the first window. Preserve the holdout. [Experiment report](experiments/E0013-vix-calendar-carry.md).
+
+## Reject the fixed E0014 overnight schedule
+
+**Date:** 2026-12-06
+
+One of eight asset-window results was positive at the registered stress cost. All exceeded the sampled drawdown limit. The 2025 and later holdout stays untouched. [Experiment report](experiments/E0014-etf-overnight.md).
