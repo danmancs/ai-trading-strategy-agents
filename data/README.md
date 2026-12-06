@@ -11,4 +11,3 @@ Preferred no-cost starting sources:
 - Exchange public APIs only for bounded refreshes, not undocumented bulk scraping.
 
 Use `data/raw/`, `data/canonical/`, and `data/cache/` locally or on ManchNAS. These directories must remain ignored. Commit only small test fixtures whose redistribution terms allow it.
-

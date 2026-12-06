@@ -10,4 +10,3 @@ Append-only. Register an experiment before observing validation results.
 | E0004 | Proposed | 2026-12-06 | Test whether simple conventional crypto factors survive nested validation | Binance + Kraken daily/4h | Fixed family declared before validation | Pending pre-registration |
 | E0005 | Proposed | 2026-12-06 | Determine break-even costs and capacity for E0004 survivors | E0004 ledgers + venue costs | No new strategy selection | Pending E0004 |
 | E0006 | Proposed | 2026-12-06 | Test whether AI improves sealed-holdout results per trial/dollar over conventional search | E0002 manifest | Equal wall time, trials and data | Pending I0001 |
-

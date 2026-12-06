@@ -6,7 +6,7 @@ Find a small number of repeatable, capacity-appropriate market inefficiencies. T
 
 ## Current status
 
-- This repository is a research fork candidate based on `roan-maverick/ai-trading-strategy-agents` at upstream commit `545c176`.
+- Quant Research Lab lives in `danmancs/ai-trading-strategy-agents`, a GitHub fork of `roan-maverick/ai-trading-strategy-agents` based on upstream commit `545c176`.
 - The upstream software is useful as an auditable prototype and strategy-DSL test harness, but is not accepted as the statistical foundation. Read `docs/quant-research-lab/INITIAL_ASSESSMENT.md` before changing it.
 - The current out-of-sample claim is invalid for iterative discovery because OOS results are used to rank and evolve later candidates. Treat all existing results as development results.
 - No strategy has demonstrated commercial viability. Experiment E0001 rejected all 35 candidates.
@@ -46,4 +46,3 @@ Find a small number of repeatable, capacity-appropriate market inefficiencies. T
 - The experiment register is append-only. Merge shared schema/test changes before launching dependent parallel experiments.
 - An independent reviewer task should challenge timestamp alignment, leakage, costs, multiple testing, and reproducibility before an experiment is promoted.
 - Commit often; a new cloud task has a separate workspace and cannot see another task's uncommitted files.
-

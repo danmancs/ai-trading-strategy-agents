@@ -1,7 +1,7 @@
 # Quant Research Lab: initial assessment
 
-**Assessment date:** 6 December 2026 (Australia/Brisbane)  
-**Decision:** proceed with a constrained research programme, not an autonomous trading platform.  
+**Assessment date:** 6 December 2026 (Australia/Brisbane)
+**Decision:** proceed with a constrained research programme, not an autonomous trading platform.
 **Confidence:** high that the proposed workflow can accelerate research; low that AI-generated strategies currently provide independent alpha.
 
 ## Executive conclusion
@@ -168,4 +168,3 @@ Free initial crypto data are practical: Binance publishes daily/monthly public a
 ## Bottom line
 
 Proceed, but change the question from “can an agent swarm find profitable strategies?” to “does a controlled, fully logged AI-assisted research arm produce more sealed-holdout net alpha per dollar and per trial than conventional research?” The upstream project is a useful prototype to falsify and improve, not evidence that the answer is yes.
-

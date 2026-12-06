@@ -37,4 +37,3 @@ The upstream cache did not create a committed source checksum or immutable manif
 ## Decision
 
 All candidates rejected. The run shows that the program operates and that its gate can reject candidates. It provides no evidence of commercial alpha and cannot validate the OOS claim because the same segment is available to selection logic.
-

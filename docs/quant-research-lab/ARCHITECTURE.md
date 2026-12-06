@@ -32,4 +32,3 @@ Use for repository work, bounded downloads, historical runs, documentation, and 
 ## ManchNAS
 
 Later Docker services may own object/Parquet storage, scheduled ingestion, an experiment database, paper-trading event capture, secrets, monitoring, and execution. Promote only deterministic, pinned artifacts. The NAS should not depend on an open Codex conversation or ephemeral cloud workspace.
-

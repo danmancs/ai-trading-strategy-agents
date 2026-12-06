@@ -2,26 +2,31 @@
 
 ## D0001 — treat the supplied repository as related, not canonical
 
-**Date:** 2026-12-06  
+**Date:** 2026-12-06
 The exact cited article contains no repository link. The author linked this repository from a separate later post. Preserve it as the closest relevant implementation, with that provenance caveat.
 
 ## D0002 — adapt selectively; replace validation core
 
-**Date:** 2026-12-06  
+**Date:** 2026-12-06
 Retain the MIT-licensed history, safe DSL, causal tests, and rapid screening ideas. Replace the selection/validation workflow before relying on results because the advertised OOS data influence evolution and the “walk-forward” metric is not walk-forward selection.
 
 ## D0003 — Codex tasks, not a separately billed LLM application, for Phase 0/1
 
-**Date:** 2026-12-06  
+**Date:** 2026-12-06
 Use subscription-backed Codex tasks for hypotheses, implementation, experiments, and review. Keep evaluation deterministic. Do not enable upstream runtime LLM providers until E0006 justifies their incremental cost.
 
 ## D0004 — no platform build before evidence
 
-**Date:** 2026-12-06  
+**Date:** 2026-12-06
 Defer dashboards, autonomous daemons, execution, and ManchNAS deployment. First deliver dataset/trial integrity, conventional baselines, and a sealed-holdout comparison.
 
 ## D0005 — remote fork blocked
 
-**Date:** 2026-12-06  
-GitHub authenticated as `danmancs`, but `gh repo fork` returned HTTP 403 `Resource not accessible by integration`. Work continues in a local clone with upstream history intact. Do not create an unrelated repository copy; retry only after the GitHub connector/token can create forks.
+**Date:** 2026-12-06
+GitHub authenticated as `danmancs`, but the initial API request to create a fork returned HTTP 403 `Resource not accessible by integration`. The baseline was committed in a local clone with upstream history intact.
 
+## D0006 — verify the user-created fork as the project remote
+
+**Date:** 2026-12-06
+
+GitHub confirmed that `danmancs/ai-trading-strategy-agents` is a fork of `roan-maverick/ai-trading-strategy-agents` and that its `main` branch points to upstream commit `545c176` before publication. Use this fork for Quant Research Lab work.

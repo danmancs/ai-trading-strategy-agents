@@ -63,4 +63,3 @@ Thresholds must be registered per experiment. Default minimums for promotion to 
 - economic mechanism remains plausible and results are not dependent on one asset, date boundary, or narrow parameter value.
 
 Promotion to paper trading additionally requires a positive sealed holdout, independent reproduction in a second engine, and no unresolved high-severity audit finding. These are research gates, not guarantees.
-

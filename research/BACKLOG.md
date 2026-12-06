@@ -17,4 +17,3 @@ Priority order is a decision, not a promise that every item will be performed.
 | I0003 | P2 | Independent NautilusTrader reproduction adapter | Trade ledger reconciles within declared tolerance |
 | I0004 | Deferred | Dashboard and orchestration | Only after a Phase 2 survivor |
 | I0005 | Deferred | Paper/live execution | Separate explicit authorisation required |
-
