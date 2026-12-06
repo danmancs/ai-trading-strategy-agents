@@ -1,0 +1,7 @@
+{
+  "release": "snapshot-2026-12",
+  "url": "https://github.com/Johnbrick123/sp500-data/releases/download/snapshot-2026-12/prices.parquet",
+  "documentation": "https://github.com/Johnbrick123/sp500-data",
+  "sha256": "d078a56d7b1c36ebe5119023adc65dbce778eabf29304529607d8be417e6b395",
+  "universe": ["SPY", "EFA", "IEF", "GLD", "VNQ", "SHY"]
+}
